@@ -1,5 +1,5 @@
 {
- "note": "core = every session. rotate = 2 per session, by topic or in turn. trial = being tested. candidates = not tested yet. Counts are kept by the coach. First tested 2026-12-28.",
+ "note": "core = every session. rotate = 2 per session: one from beat 'legends', one by topic. trial = being tested. candidates = not tested yet. Counts are kept by the coach. First tested 2026-12-28.",
  "accounts": [
   {
    "handle": "Reuters",
@@ -22,14 +22,6 @@
    "beat": "headlines",
    "status": "core",
    "note": "Fast, relays others",
-   "useful": 0,
-   "false_or_stale": 0
-  },
-  {
-   "handle": "financialjuice",
-   "beat": "headlines",
-   "status": "core",
-   "note": "Market wrap and filings",
    "useful": 0,
    "false_or_stale": 0
   },
@@ -62,6 +54,38 @@
    "beat": "crypto",
    "status": "core",
    "note": "Ethereum and crypto news, several posts a day",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "michaeljburry",
+   "beat": "investors",
+   "status": "core",
+   "note": "Often bearish on AI. Use new positions, filings and data, not mood",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "BillAckman",
+   "beat": "investors",
+   "status": "core",
+   "note": "Many posts are politics: use only stocks, stakes and filings. Promotes his own holdings, such as Fannie Mae and Freddie Mac",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "DanielTNiles",
+   "beat": "investors",
+   "status": "core",
+   "note": "Fund manager. Weekly market review, usually on weekends",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "financialjuice",
+   "beat": "headlines",
+   "status": "rotate",
+   "note": "Overlaps with the other headline accounts",
    "useful": 0,
    "false_or_stale": 0
   },
@@ -178,32 +202,16 @@
    "false_or_stale": 0
   },
   {
-   "handle": "michaeljburry",
-   "beat": "investors",
-   "status": "rotate",
-   "note": "",
-   "useful": 0,
-   "false_or_stale": 0
-  },
-  {
-   "handle": "BillAckman",
-   "beat": "investors",
-   "status": "rotate",
-   "note": "",
-   "useful": 0,
-   "false_or_stale": 0
-  },
-  {
    "handle": "DanielSLoeb1",
-   "beat": "investors",
+   "beat": "legends",
    "status": "rotate",
-   "note": "",
+   "note": "Third Point. Many posts are politics: use only stocks and stakes",
    "useful": 0,
    "false_or_stale": 0
   },
   {
    "handle": "CathieDWood",
-   "beat": "investors",
+   "beat": "legends",
    "status": "rotate",
    "note": "Holds TSLA, so not neutral",
    "useful": 0,
@@ -214,14 +222,6 @@
    "beat": "headlines",
    "status": "rotate",
    "note": "Fast headlines on policy and tech. Holds PLTR. Relays: confirm elsewhere",
-   "useful": 0,
-   "false_or_stale": 0
-  },
-  {
-   "handle": "DanielTNiles",
-   "beat": "investors",
-   "status": "rotate",
-   "note": "Weekly market review, usually on weekends: good for the week ahead",
    "useful": 0,
    "false_or_stale": 0
   },
@@ -237,7 +237,7 @@
    "handle": "howardlutnick",
    "beat": "policy",
    "status": "rotate",
-   "note": "Commerce Secretary, personal account: chips and trade",
+   "note": "Commerce Secretary, personal account: chips and trade. First choice for the topic slot until the chip law settles in January",
    "useful": 0,
    "false_or_stale": 0
   },
@@ -267,9 +267,9 @@
   },
   {
    "handle": "TruthGundlach",
-   "beat": "investors",
+   "beat": "legends",
    "status": "rotate",
-   "note": "Bond investor, posts rarely",
+   "note": "DoubleLine. Bonds and credit, posts rarely",
    "useful": 0,
    "false_or_stale": 0
   },
@@ -314,6 +314,22 @@
    "false_or_stale": 0
   },
   {
+   "handle": "RealJimChanos",
+   "beat": "legends",
+   "status": "rotate",
+   "note": "Well-known short seller. Posts often on TSLA, AI chips and data centers. Usually negative, so not neutral",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "davidein",
+   "beat": "legends",
+   "status": "rotate",
+   "note": "Greenlight. Posts rarely about stocks",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
    "handle": "lookonchain",
    "beat": "crypto",
    "status": "trial",
@@ -351,7 +367,7 @@
   "USTreasury": "Posts from Dec 25",
   "CitronResearch": "Quiet since June",
   "WhaleWisdom": "Quiet since April",
-  "Carl_C_Icahn": "Quiet since 2025",
+  "Carl_C_Icahn": "Quiet since 2025: use filings",
   "HindenburgRes": "Quiet since January 2025",
   "GrizzlyReports": "Account not found",
   "TheBlock__": "Account not found",
@@ -362,7 +378,9 @@
   "POTUS": "Last visible post is from March 2025",
   "RayDalio": "Life principles, no market news seen",
   "VitalikButerin": "No market news seen. For upgrades use news sites",
-  "brian_armstrong": "Company promotion. For Coinbase news use news sites"
+  "brian_armstrong": "Company promotion. For Coinbase news use news sites",
+  "WarrenBuffett": "No posts since 2016: use Berkshire filings",
+  "CliffordAsness": "Mostly politics"
  },
  "candidates": [
   "chamath",
@@ -385,5 +403,19 @@
   "BarrySilbert",
   "Stephanie_Link",
   "AAmoroso_1"
- ]
+ ],
+ "filings_watch": {
+  "how": "Not on X or not posting. In the close session do one web search for new SEC filings, letters or interviews by these investors or the legends above.",
+  "investors": [
+   "Warren Buffett / Berkshire Hathaway",
+   "Stanley Druckenmiller / Duquesne",
+   "David Tepper / Appaloosa",
+   "Seth Klarman / Baupost",
+   "Carl Icahn",
+   "Ray Dalio / Bridgewater",
+   "Paul Tudor Jones / Tudor",
+   "Howard Marks / Oaktree"
+  ],
+  "note": "Form 13F shows holdings at the end of a quarter and is published up to 45 days later, so it is old news about positions. The next deadline is expected on 2027-02-16. Schedules 13D and 13G and Form 4 are much fresher."
+ }
 }
