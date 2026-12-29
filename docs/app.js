@@ -44,8 +44,15 @@ const RESULT = { open: 'Open', hit: 'Happened', miss: 'Did not happen', void: 'V
 function prediction(p, brief) {
   return el('div.pred', null, el('p', null, p.claim),
     p.status !== 'open' && el('p.small', null, el('b', null, RESULT[p.status]), p.outcome_price != null ? `. It closed at ${price(p.outcome_price)}.` : ''),
-    ruler(p), !brief && el('p.small', null, p.why), !brief && el('p.small', null, el('b', null, 'Wrong if: '), p.wrong_if),
-    !brief && p.skeptic && el('p.small', null, el('b', null, 'After the challenge: '), p.skeptic));
+    ruler(p), !brief && el('details.small', null, el('summary', null, 'Why, and what would make it wrong'), el('p', null, p.why), el('p', null, el('b', null, 'Wrong if: '), p.wrong_if),
+      p.skeptic && el('p', null, el('b', null, 'After the challenge: '), p.skeptic)));
+}
+function cases(list) {
+  const mixed = new Set(list.map(k => k.symbol)).size > 1;
+  return table([['Past event'], ['First day', '.r'], ['Next day', '.r.wide'], ['5 days', '.r'], ['20 days', '.r']], list.map(k => {
+    const next = move(k.d1); next.classList.add('wide');
+    return [el('td', null, k.event, el('div.quiet', null, (mixed ? k.symbol + ', ' : '') + new Date(k.date + 'T12:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric', year: 'numeric' }))), move(k.d0), next, move(k.d5), move(k.d20)];
+  }));
 }
 function story(i, preds) {
   const h = i.history || {}, c = i.challenge || {}, mine = preds.filter(p => p.item_id === i.id);
@@ -56,8 +63,7 @@ function story(i, preds) {
       el('p', null, i.what), i.why_it_matters && el('p', null, i.why_it_matters),
       i.reaction && [el('h4', null, 'Price reaction so far'), el('p', null, i.reaction)],
       el('h4', null, 'What similar news did before'), el('p', null, h.summary),
-      h.cases?.length ? table([['Past event'], ['Price'], ['First day', '.r'], ['Next day', '.r'], ['5 days', '.r'], ['20 days', '.r']], h.cases.map(k => [el('td', null, k.event, el('div.quiet', null, new Date(k.date + 'T12:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric', year: 'numeric' }))), k.symbol, move(k.d0), move(k.d1), move(k.d5), move(k.d20)])) : null,
-      h.limits && el('p.small.quiet', null, h.limits),
+      h.cases?.length ? el('details', null, el('summary', null, `See the ${h.cases.length} past cases`), cases(h.cases), h.limits && el('p.small.quiet', null, h.limits)) : h.limits && el('p.small.quiet', null, h.limits),
       mine.length ? [el('h4', null, mine.length > 1 ? 'Predictions' : 'Prediction'), el('div', null, mine.map(p => prediction(p)))] : null,
       el('h4', null, 'Sources'),
       el('ul.links', null, i.posts.map(p => el('li', null, link(p.url, '@' + p.handle + ' on X'), p.says ? ': ' + p.says : '')), (i.confirmed_by || []).map(s => el('li', null, link(s.url, s.name))))),
@@ -99,10 +105,10 @@ async function archive() {
   show(el('h1', null, 'Past reports'), el('ul.list', null, reports.map(r => el('li', null, el('a', { href: '#report/' + r.id }, r.headline), el('p.small.quiet', null, `${SESSION[r.session]}, ${when(r.published_at)}. ${r.items} ${r.items === 1 ? 'story' : 'stories'}, ${r.high} high impact.`)))));
 }
 function about() {
-  const li = (a, b) => el('li', null, el('b', null, a + '. '), b);
+  const li = (a, b) => el('li', null, el('b', null, a), ' ' + b);
   show(el('h1', null, 'Six AI agents, and one of them is there to disagree'), el('div.prose', { style: { marginTop: '22px' } },
     el('ul', null, li('Scout', 'reads public X accounts and brings back posts with links.'), li('Historian', 'calculates what prices did after similar news.'), li('Forecaster', 'makes a few predictions with a price and a date.'), li('Skeptic', 'checks the news against outside sources, attacks each prediction and sets the final probability. Its notes are in blue beside each story.'), li('Web engineer', 'keeps this site running.'), li('Coach', 'reviews the results every Sunday and changes how the team works.')),
-    el('h2', null, 'Reading a prediction'), el('p', null, 'The black mark is the usual rate: how often that price move happened in any similar stretch of days since 2016. The blue dot is our estimate after today\u2019s news. The gap between them is how much we think the news matters.'),
+    el('h2', null, 'Reading a prediction'), el('p', null, 'The upright mark is the usual rate: how often that price move happened in any similar stretch of days since 2016. The blue dot is our estimate after today\u2019s news. The gap between them is how much we think the news matters.'),
     el('h2', null, 'How it improves'), el('p', null, 'Every prediction is scored at its due date. Once 20 have settled, the results set how far the team may move away from the usual rate, topic by topic. Accounts that bring stale or false stories are dropped.'),
     el('h2', null, 'What it cannot do'), el('p', null, 'It reads a small set of public accounts without logging in, so it misses things. A handful of past events is weak evidence. Prices can move before a post appears. Nothing here is advice to buy or sell.'),
     el('p', null, el('a', { href: 'https://github.com/ponds007/market-movers' }, 'See the full method and history on GitHub'))));
