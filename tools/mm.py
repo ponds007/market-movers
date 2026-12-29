@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 LEDGER, CARD, INDEX, CAL = P('docs/data/predictions.json'), P('docs/data/scorecard.json'), P('docs/data/index.json'), P('docs/data/calibration.json')
-SESSIONS = ['preopen', 'midday', 'close', 'weekahead']
+SESSIONS = ['preopen', 'midday', 'close', 'weekahead', 'extra']
 CATS = ['geopolitics', 'fed', 'policy', 'macro', 'investor', 'company', 'crypto']
 HOLIDAYS = {'2026-12-25', '2027-01-01', '2027-01-18', '2027-02-15', '2027-03-26', '2027-05-31', '2027-06-18',
             '2027-07-05', '2027-09-06', '2027-11-25', '2027-12-24'}
@@ -94,7 +94,7 @@ def problems(r):
     need = lambda o, ks, w: e.extend(f'{w}: missing {k}' for k in ks if o.get(k) in (None, '', []))
     need(r, ['id', 'date', 'session', 'published_at', 'headline', 'summary', 'market', 'items', 'coverage'], 'report')
     if r.get('session') not in SESSIONS: e.append('bad session')
-    if r.get('id') != f"{r.get('date')}-{r.get('session')}": e.append('id must be DATE-SESSION')
+    if not re.fullmatch(re.escape(f"{r.get('date')}-{r.get('session')}") + (r'\d?' if r.get('session') == 'extra' else ''), str(r.get('id'))): e.append('id must be DATE-SESSION (extra2, extra3 for more on one day)')
     ids = [i.get('id') for i in r.get('items', [])]
     if len(set(ids)) != len(ids): e.append('duplicate item id')
     for i in r.get('items', []):
@@ -119,7 +119,7 @@ def problems(r):
         try:
             hit(p['rule'], 1.0)
             if not is_session(p['due'], p['symbol']): e.append(w + ': due is not a trading day')
-            if p['due'] < r['date'] or (p['due'] == r['date'] and r['session'] in ('close', 'weekahead')): e.append(w + ': due must be in the future')
+            if p['due'] < r['date'] or (p['due'] == r['date'] and r['session'] in ('close', 'weekahead', 'extra')): e.append(w + ': due must be in the future')
         except Exception as x: e.append(f'{w}: bad rule or due ({x})')
     return e
 def cmd_validate(a):

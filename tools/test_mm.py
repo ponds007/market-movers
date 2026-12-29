@@ -24,4 +24,7 @@ before = open(m.LEDGER).read(); m.cmd_publish(a); assert open(m.LEDGER).read() =
 m.cmd_learn(None); cal = m.load(m.CAL, {}); assert cal['by_category']['macro'] == cal['default'] == .9, cal
 bad = rep(1, '2026-12-01', '2026-12-05', .9, 1); assert any('trading day' in e for e in m.problems(bad))
 bad = rep(1, '2026-12-01', '2026-12-02', .99, 1); assert any('p_raw' in e for e in m.problems(bad))
+ok = rep(1, '2026-12-01', '2026-12-02', .5, 1); ok.update(id='2026-12-01-extra2', session='extra'); ok['predictions'][0]['id'] = '2026-12-01-extra2-p1'
+assert not m.problems(ok), m.problems(ok)
+ok['id'] = '2026-12-01-close2'; assert m.problems(ok)
 print('ALL TESTS PASS')

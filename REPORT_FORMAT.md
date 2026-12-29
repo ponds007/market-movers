@@ -1,6 +1,6 @@
 # Report format
 
-`runs/<id>.json`, where id = `YYYY-MM-DD-<session>` (Pacific date; session is preopen, midday, close or weekahead).
+`runs/<id>.json`, where id = `YYYY-MM-DD-<session>` (Pacific date; session is preopen, midday, close, weekahead or extra).
 
 ```
 {

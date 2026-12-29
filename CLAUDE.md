@@ -25,6 +25,7 @@ write the forecast. If agents cannot be started, do the roles one after another 
 | `midday` | weekdays 9:17 AM | none; add a skeptic only if there is a new high-impact story | Only what is new since the last report. Normally 0 to 3 items and no predictions |
 | `close` | weekdays 2:19 PM | scout, historian, forecaster, skeptic | What moved, score due predictions, set new ones |
 | `weekahead` | Sunday 5:12 PM | scout, historian, forecaster, skeptic, coach | Weekend news, week ahead calendar, learning |
+| `extra` | only when the owner asks | skeptic | What is new since the last report. At most 4 stories and 2 predictions. Id `DATE-extra`, then `-extra2` |
 
 **Usage.** The owner's Claude limit is shared with other work, and on day one three scouts used it up (about 280,000 tokens each).
 So: one scout at a time, at most 12 accounts (10 core, 1 legendary investor in turn, 1 by topic), each opened once. An X page costs about 10,000 tokens. Save after each account,

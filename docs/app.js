@@ -18,7 +18,7 @@ const pct = x => x == null ? 'n/a' : (x > 0 ? '+' : x < 0 ? '\u2212' : '') + Mat
 const dir = x => x > 0 ? 'up' : x < 0 ? 'down' : '';
 const P = p => Math.round(p * 100) + '%';
 const price = x => Number(x).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const SESSION = { preopen: 'Before the open', midday: 'Mid-session', close: 'After the close', weekahead: 'Week ahead' };
+const SESSION = { preopen: 'Before the open', midday: 'Mid-session', close: 'After the close', weekahead: 'Week ahead', extra: 'Extra report' };
 const CHECK = { confirmed: 'Confirmed', reported: 'Reported, not confirmed', unverified: 'Unverified' };
 const VERDICT = { stands: 'The skeptic finds it holds up', weakened: 'The skeptic says it is overstated', rejected: 'The skeptic rejects this' };
 const CAT = { geopolitics: 'Geopolitics', fed: 'Federal Reserve', policy: 'Policy', macro: 'Economy', investor: 'Big investor', company: 'Company', crypto: 'Crypto' };
