@@ -1,0 +1,129 @@
+{
+ "predictions": [
+  {
+   "id": "2026-12-28-close-p1",
+   "item_id": "n5",
+   "symbol": "TSLA",
+   "category": "company",
+   "claim": "Tesla closes below $370 on January 4",
+   "rule": {
+    "type": "close_below",
+    "level": 370.0
+   },
+   "due": "2027-01-04",
+   "days": 4,
+   "ref_price": 385.83,
+   "base_rate": 0.222,
+   "p_initial": 0.28,
+   "why": "January 4 is the first trading day after the delivery report, so a big move is more likely than in a normal week. Tesla fell on the first day after 4 of the last 5 fourth-quarter reports, but only 2 of those falls were bigger than the 4.1% needed here. Five cases are few, so the move from the base rate is small.",
+   "wrong_if": "Deliveries clearly beat the roughly 479,600 analysts expect, or Tesla rallies before the report.",
+   "p_raw": 0.25,
+   "skeptic": "Cut from 28% to 25%. The base rate checks out at 22%, but bank estimates sit above the quoted forecast, so a clear miss looks less likely, and five past cases are too few to lean on.",
+   "p": 0.25,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-28-close-p2",
+   "item_id": "n1",
+   "symbol": "NVDA",
+   "category": "policy",
+   "claim": "Nvidia closes above $140 on January 5",
+   "rule": {
+    "type": "close_above",
+    "level": 140.0
+   },
+   "due": "2027-01-05",
+   "days": 5,
+   "ref_price": 141.85,
+   "base_rate": 0.674,
+   "p_initial": 0.64,
+   "why": "The chip law has been known since before Christmas, and Nvidia was flat on December 28, so most of it looks priced in. The small cut is for the chance that China retaliates once the law starts on January 1.",
+   "wrong_if": "China answers with rare earth limits or steps against Nvidia, or chip stocks fall for another reason.",
+   "p_raw": 0.64,
+   "skeptic": "Left at 64%. The base rate checks out at 67%, or 63% using only prices since 2025, and the cushion is just 1.3%, less than Nvidia moves on a typical day lately (about 2%).",
+   "p": 0.64,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-28-close-p3",
+   "item_id": "n6",
+   "symbol": "ETH/USD",
+   "category": "crypto",
+   "claim": "Ethereum closes above $1,500 on January 4 (midnight UTC)",
+   "rule": {
+    "type": "close_above",
+    "level": 1500.0
+   },
+   "due": "2027-01-04",
+   "days": 7,
+   "ref_price": 1574.69,
+   "base_rate": 0.725,
+   "p_initial": 0.73,
+   "why": "The news barely changes the odds. The Coinbase theft is small next to most past cases, and Ethereum's median move five days after those was only +0.3%. The price has edged up to about $1,583 since the last close.",
+   "wrong_if": "The thief sells the stolen Ethereum quickly, or the wider crypto market drops about 5%.",
+   "p_raw": 0.73,
+   "skeptic": "Left at 73%. The base rate checks out and the theft is too small to change it, though Ethereum already dipped to about $1,522 on December 28.",
+   "p": 0.73,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-28-close-p4",
+   "item_id": "n2",
+   "symbol": "USO",
+   "category": "geopolitics",
+   "claim": "The oil fund USO closes above $140 on January 5",
+   "rule": {
+    "type": "close_above",
+    "level": 140.0
+   },
+   "due": "2027-01-05",
+   "days": 5,
+   "ref_price": 135.5,
+   "base_rate": 0.247,
+   "p_initial": 0.31,
+   "why": "USO was higher five sessions after all 6 past Gulf attacks we checked, and it needs 3.3% here. Those were mostly bigger shocks, picked because they were well known. Oil rose only slightly after the second strike, so the increase is modest.",
+   "wrong_if": "Tankers keep passing without a larger attack, or talks calm the strait.",
+   "p_raw": 0.27,
+   "skeptic": "Cut from 31% to 27%. The six past cases were picked because they were big; after ships were attacked on December 24 the fund fell, and oil barely moved on this news.",
+   "p": 0.27,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-28-close-p5",
+   "item_id": "n4",
+   "symbol": "TLT",
+   "category": "fed",
+   "claim": "The long Treasury bond fund TLT closes above $80 on December 31",
+   "rule": {
+    "type": "close_above",
+    "level": 80.0
+   },
+   "due": "2026-12-31",
+   "days": 3,
+   "ref_price": 79.67,
+   "base_rate": 0.376,
+   "p_initial": 0.4,
+   "why": "TLT rose on the day of 4 of 6 similar Fed minutes, with a median gain of 0.4%, about what is needed here. A January rate rise is already seen as about 85% likely, which leaves less room for a bad surprise. Six cases are few, so the change is small.",
+   "wrong_if": "The minutes point to more or faster rate rises than expected, or unusually low jobless claims push yields up.",
+   "p_raw": 0.4,
+   "skeptic": "Left at 40%. Bonds were up at least 0.4% two days after 5 of 6 similar minutes, but those were helped by early January data, and the Fed's own forecasts point to more rises.",
+   "p": 0.4,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  }
+ ]
+}

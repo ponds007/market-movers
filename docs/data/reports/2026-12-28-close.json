@@ -1,0 +1,899 @@
+{
+ "id": "2026-12-28-close",
+ "date": "2026-12-28",
+ "session": "close",
+ "published_at": "2026-12-28T21:23:36-08:00",
+ "headline": "Stocks shrug off a US strike on Cuba as an AI chip ban and Tesla's numbers draw near",
+ "summary": "The S&P 500 slipped 0.2% on December 28 after the US hit Cuba's drone and missile program overnight. The bigger dated risks come next: Fed minutes on Wednesday, a ban on top AI chip sales to China from January 1, and Tesla's deliveries around January 2. Two more tankers were hit in the Strait of Hormuz, and the second report came after oil had settled.",
+ "market": [
+  {
+   "symbol": "SPY",
+   "label": "S&P 500 fund (SPY)",
+   "price": 738.58,
+   "change_pct": -0.22,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "QQQ",
+   "label": "Nasdaq 100 fund (QQQ)",
+   "price": 678.67,
+   "change_pct": -0.32,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "SMH",
+   "label": "Chip fund (SMH)",
+   "price": 451.88,
+   "change_pct": 0.72,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "USO",
+   "label": "Oil fund (USO)",
+   "price": 135.5,
+   "change_pct": -0.38,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "GLD",
+   "label": "Gold fund (GLD)",
+   "price": 329.02,
+   "change_pct": -1.03,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "TLT",
+   "label": "Long bonds (TLT)",
+   "price": 79.67,
+   "change_pct": 0.0,
+   "asof": "2026-12-28T16:00:00-05:00"
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "TSLA",
+   "label": "Tesla",
+   "price": 385.83,
+   "change_pct": -1.95,
+   "asof": "2026-12-28T16:00:00-05:00",
+   "note": "No new company news behind the fall. Deliveries are due around Saturday, and trading reacts on Monday, January 4."
+  },
+  {
+   "symbol": "NVDA",
+   "label": "Nvidia",
+   "price": 141.85,
+   "change_pct": 0.01,
+   "asof": "2026-12-28T16:00:00-05:00",
+   "note": "Flat. The China chip ban starts January 1. The CEO's 933,000 shares in today's filing were a gift to his family foundation and a charity fund, not a sale."
+  },
+  {
+   "symbol": "ETH/USD",
+   "label": "Ethereum",
+   "price": 1574.69,
+   "change_pct": -0.27,
+   "asof": "2026-12-28T19:00:00-05:00",
+   "note": "Down with the wider crypto market. Price is the December 28 close at midnight UTC."
+  }
+ ],
+ "items": [
+  {
+   "id": "n1",
+   "title": "Ban on top AI chip sales to China takes effect January 1",
+   "category": "policy",
+   "impact": "high",
+   "tickers": [
+    "NVDA",
+    "SMH",
+    "MP"
+   ],
+   "what": "President Trump said on December 27 that he will neither sign nor veto the Export Controls Modernization Act, so it is set to become law on January 1. It bars sales of the most advanced AI chips to China, including Nvidia's Blackwell. China has threatened to retaliate, and traders are watching rare earths.",
+   "posts": [
+    {
+     "handle": "LiveSquawk",
+     "url": "https://x.com/LiveSquawk/status/2137527706174804233",
+     "says": "Citing AP: Trump will not sign the chip export bill, but it becomes law anyway.",
+     "posted": "2026-12-28T12:34:53Z"
+    },
+    {
+     "handle": "business",
+     "url": "https://x.com/business/status/2137708440587784693",
+     "says": "The Pentagon unexpectedly took Chinese memory maker CXMT off its military-linked list.",
+     "posted": "2026-12-29T00:33:03Z"
+    }
+   ],
+   "confirmed_by": [
+    {
+     "name": "AP via Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    }
+   ],
+   "verification": "confirmed",
+   "why_it_matters": "It decides how much of China Nvidia can still sell to, and what China may cut off in return.",
+   "reaction": "Nvidia fell 4.6% on December 22 after Congress passed the bill, won most of that back the next day and closed flat at $141.85 on December 28. Rare earth miner MP Materials rose 1.3% on December 28 and is up about 17% since December 21.",
+   "history": {
+    "summary": "In 6 past cases of new US limits on AI chip sales, Nvidia's median move was -5.8% on the first day and -4.9% after five more sessions. It fell on the first day in 5 of 6. After 20 sessions the results were split evenly, with a median of +2.7%.",
+    "cases": [
+     {
+      "date": "2022-09-01",
+      "event": "US told Nvidia it needs a licence to sell its A100 and H100 AI chips to China (news after the Aug 31 close)",
+      "symbol": "NVDA",
+      "d0": -7.67,
+      "d1": -9.59,
+      "d5": -4.68,
+      "d20": -19.58
+     },
+     {
+      "date": "2022-10-07",
+      "event": "US published broad limits on AI chips and chip equipment for China",
+      "symbol": "NVDA",
+      "d0": -8.03,
+      "d1": -11.12,
+      "d5": -14.49,
+      "d20": 7.81
+     },
+     {
+      "date": "2023-10-17",
+      "event": "US tightened the limits to cover the A800 and H800 chips made for China",
+      "symbol": "NVDA",
+      "d0": -4.68,
+      "d1": -8.46,
+      "d5": -5.28,
+      "d20": 7.73
+     },
+     {
+      "date": "2024-12-02",
+      "event": "US added limits on memory for AI chips, chip tools and Chinese firms (little direct effect on Nvidia)",
+      "symbol": "NVDA",
+      "d0": 0.27,
+      "d1": 1.45,
+      "d5": 0.41,
+      "d20": -2.86
+     },
+     {
+      "date": "2025-01-13",
+      "event": "US proposed worldwide caps on AI chip sales",
+      "symbol": "NVDA",
+      "d0": -1.97,
+      "d1": -3.05,
+      "d5": 3.62,
+      "d20": -2.29
+     },
+     {
+      "date": "2025-04-16",
+      "event": "Nvidia said its H20 China chip needs a licence and warned of a $5.5 billion charge (news after the Apr 15 close)",
+      "symbol": "NVDA",
+      "d0": -6.87,
+      "d1": -9.55,
+      "d5": -5.14,
+      "d20": 20.17
+     }
+    ],
+    "limits": "In the past cases the news was fresh. This law was already known: Nvidia fell 4.6% on December 22, the first session after Congress passed it, won most of that back the next day, and was flat (+0.01%) on December 28. January 1 is a start date, not a new surprise, so expect less than these cases suggest."
+   },
+   "challenge": {
+    "news": "The bill, the January 1 date and the Blackwell ban are reported by AP. One outlet worked out that the president's deadline could fall on January 2 or 4, and some parts of the law only start 60 or 150 days later.",
+    "strongest_counter": "This may change little. Rules in place since January 2026 already left Blackwell above the limit for case-by-case approval, and older chips such as the H200 can still be licensed under the new law. Nvidia won back its December 22 fall within days, and the US has just taken a Chinese chip maker off a military blacklist, which points to calmer relations.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n2",
+   "title": "Two more tankers hit in the Strait of Hormuz",
+   "category": "geopolitics",
+   "impact": "high",
+   "tickers": [
+    "USO"
+   ],
+   "what": "The UK maritime agency UKMTO says projectiles struck two tankers near Oman on December 28 as they passed through the strait, and one sailor was hurt. Oil had already settled lower for the day before the second strike was reported. Brent then edged up to about $90.56 early on December 29 in Asia.",
+   "posts": [
+    {
+     "handle": "Reuters",
+     "url": "https://x.com/Reuters/status/2137712749001977951",
+     "says": "UKMTO: two tankers hit by projectiles near Oman.",
+     "posted": "2026-12-29T00:50:10Z"
+    },
+    {
+     "handle": "sentdefender",
+     "url": "https://x.com/sentdefender/status/2137693993639219610",
+     "says": "Relays US Central Command: an Iranian unmanned boat trying to lay mines was destroyed.",
+     "posted": "2026-12-28T23:35:39Z"
+    }
+   ],
+   "confirmed_by": [
+    {
+     "name": "InvestingLive",
+     "url": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/"
+    },
+    {
+     "name": "BusinessToday Malaysia",
+     "url": "https://www.businesstoday.com.my/2026/12/29/hormuz-tensions-keep-oil-prices-near-us90-a-barrel/"
+    },
+    {
+     "name": "Reuters via gCaptain, on the December 24 attacks",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    }
+   ],
+   "verification": "confirmed",
+   "why_it_matters": "Before this year's war, about a fifth of the world's oil passed through this strait.",
+   "reaction": "The oil fund USO closed at $135.50 on December 28, down 0.4%, before the second strike was known. In early Asian trading on December 29, US crude was up 0.6% at $80.33.",
+   "history": {
+    "summary": "In 6 past attacks on Gulf shipping or oil sites, the oil fund USO's median move was +4.1% on the first day and +9.6% after five more sessions. It was higher after five sessions in all 6 cases, but in only 3 of the 5 cases that have 20 sessions of data.",
+    "cases": [
+     {
+      "date": "2019-05-13",
+      "event": "Four ships damaged off Fujairah, UAE (weekend news)",
+      "symbol": "USO",
+      "d0": -1.25,
+      "d1": 0.23,
+      "d5": 2.41,
+      "d20": -13.47
+     },
+     {
+      "date": "2019-06-13",
+      "event": "Two tankers attacked in the Gulf of Oman",
+      "symbol": "USO",
+      "d0": 2.26,
+      "d1": 2.82,
+      "d5": 11.37,
+      "d20": 17.67
+     },
+     {
+      "date": "2019-09-16",
+      "event": "Drones and missiles hit the Abqaiq oil plant in Saudi Arabia (weekend news)",
+      "symbol": "USO",
+      "d0": 12.15,
+      "d1": 7.43,
+      "d5": 6.73,
+      "d20": -2.27
+     },
+     {
+      "date": "2026-07-07",
+      "event": "Three commercial ships struck near the Strait of Hormuz, July 6 to 7",
+      "symbol": "USO",
+      "d0": 4.38,
+      "d1": 7.53,
+      "d5": 15.16,
+      "d20": 10.95
+     },
+     {
+      "date": "2026-09-01",
+      "event": "Two supertankers struck leaving Hormuz late on Aug 31, just after US strikes on Iran resumed",
+      "symbol": "USO",
+      "d0": 5.46,
+      "d1": 5.57,
+      "d5": 12.17,
+      "d20": 8.95
+     },
+     {
+      "date": "2026-12-16",
+      "event": "At least eight tankers hit in about 24 hours, the most in a day of this war",
+      "symbol": "USO",
+      "d0": 3.89,
+      "d1": 6.77,
+      "d5": 7.91,
+      "d20": null
+     }
+    ],
+    "limits": "The cases picked are well-known, large attacks, so smaller ones that did nothing are missing and the rise is probably overstated. Three of the 6 come from this year's war, when other fighting also moved oil. Two more tankers is a smaller shock than eight in a day, and USO slipped 0.4% on December 28, before the second strike was reported."
+   },
+   "challenge": {
+    "news": "The two strikes and one injury are confirmed through the UK maritime agency. Who fired is not known, and both ships' crews were otherwise reported safe.",
+    "strongest_counter": "Tanker attacks have become common in this war, and oil no longer jumps each time. After ships were attacked off Oman on December 24, the oil fund USO fell 1.1% that day. The past cases shown here are the famous ones, which makes a rise look more certain than it is.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n3",
+   "title": "US strikes Cuba's drone and missile program",
+   "category": "geopolitics",
+   "impact": "medium",
+   "tickers": [
+    "SPY",
+    "ITA"
+   ],
+   "what": "The US struck Cuba overnight into December 28. The White House says it hit a military facility and shipyard in the Port of Havana where drones were being built, and calls it a success. House Democrats plan a war powers vote, and Senator Schumer says a briefing showed no imminent threat.",
+   "posts": [
+    {
+     "handle": "Reuters",
+     "url": "https://x.com/Reuters/status/2137449972337709169",
+     "says": "Trump announces a precision strike on Cuba.",
+     "posted": "2026-12-28T07:25:59Z"
+    },
+    {
+     "handle": "WhiteHouse",
+     "url": "https://x.com/WhiteHouse/status/2137711681622986929",
+     "says": "Official statement on the strike.",
+     "posted": "2026-12-29T00:45:56Z"
+    },
+    {
+     "handle": "DeItaone",
+     "url": "https://x.com/DeItaone/status/2137633501868593450",
+     "says": "Jeffries: House Democrats will move a war powers resolution.",
+     "posted": "2026-12-28T19:35:16Z"
+    },
+    {
+     "handle": "DeItaone",
+     "url": "https://x.com/DeItaone/status/2137647044768497689",
+     "says": "Schumer: the briefing showed no imminent threat.",
+     "posted": "2026-12-28T20:29:05Z"
+    }
+   ],
+   "confirmed_by": [
+    {
+     "name": "Yahoo Finance live blog",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "name": "White House post",
+     "url": "https://x.com/WhiteHouse/status/2137711681622986929"
+    }
+   ],
+   "verification": "confirmed",
+   "why_it_matters": "Markets have usually shrugged off single strikes, but not strikes that turned into a war.",
+   "reaction": "The S&P 500 fell as much as 0.7% early on December 28 and closed down 0.2%. The defense fund ITA fell 0.4%, so there was no rush into defense stocks.",
+   "history": {
+    "summary": "In 6 past sudden US strikes, the S&P 500 fund SPY's median move was +0.4% on the first day and +0.4% after five more sessions. The first day ranged from -0.8% to +1.0%. The one case that grew into a long war, Iran in 2026, was down 7.9% after 20 sessions.",
+    "cases": [
+     {
+      "date": "2017-04-07",
+      "event": "US missile strike on a Syrian air base (overnight)",
+      "symbol": "SPY",
+      "d0": -0.1,
+      "d1": -0.04,
+      "d5": -0.37,
+      "d20": 1.79
+     },
+     {
+      "date": "2018-04-16",
+      "event": "US, UK and French strikes on Syria (Friday night, Apr 13)",
+      "symbol": "SPY",
+      "d0": 0.82,
+      "d1": 1.9,
+      "d5": 0.54,
+      "d20": 2.95
+     },
+     {
+      "date": "2020-01-03",
+      "event": "US strike killed Iranian general Soleimani (overnight)",
+      "symbol": "SPY",
+      "d0": -0.76,
+      "d1": -0.38,
+      "d5": 0.26,
+      "d20": -0.23
+     },
+     {
+      "date": "2025-06-23",
+      "event": "US bombed Iranian nuclear sites (weekend)",
+      "symbol": "SPY",
+      "d0": 0.99,
+      "d1": 2.1,
+      "d5": 3.97,
+      "d20": 5.82
+     },
+     {
+      "date": "2026-01-05",
+      "event": "US forces struck Venezuela and captured Maduro (Saturday, Jan 3)",
+      "symbol": "SPY",
+      "d0": 0.67,
+      "d1": 1.26,
+      "d5": 1.76,
+      "d20": 0.93
+     },
+     {
+      "date": "2026-03-02",
+      "event": "US strikes on Iran began (Saturday, Feb 28); this one was not limited and grew into a war",
+      "symbol": "SPY",
+      "d0": 0.06,
+      "d1": -0.83,
+      "d5": -1.13,
+      "d20": -7.87
+     }
+    ],
+    "limits": "Six cases are few, and other news drove much of the later moves. SPY fell 0.2% on December 28, so the first reaction has already happened. What matters is whether this stays a single strike."
+   },
+   "challenge": {
+    "news": "The strike is confirmed. What was destroyed, and how dangerous it was, rests on the US government's word, and Democratic leaders dispute the threat. I could confirm the Jeffries and Schumer remarks only through posts on X.",
+    "strongest_counter": "The small drop in stocks may have had little to do with Cuba, since trade tension with China was also in the news. If this stays a single strike, it will probably be forgotten by markets within days. The real risk is a second round, and nothing so far shows one is planned.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n4",
+   "title": "Markets see about an 85% chance of a January rate hike",
+   "category": "fed",
+   "impact": "high",
+   "tickers": [
+    "TLT",
+    "SPY",
+    "QQQ"
+   ],
+   "what": "The Fed raised rates to 4.00% to 4.25% on December 9. As of December 24 to 27, futures pricing from CME FedWatch put the odds of another quarter-point rise on January 27 near 85%. Minutes of the December meeting come out on Wednesday, December 30. Trump has called the Fed the country's most dangerous enemy.",
+   "posts": [
+    {
+     "handle": "KobeissiLetter",
+     "url": "https://x.com/KobeissiLetter/status/2137628942278500849",
+     "says": "Puts January hike odds at 88%. That is from the betting site Polymarket, in a post marked as a paid partnership.",
+     "posted": "2026-12-28T19:17:09Z"
+    },
+    {
+     "handle": "NickTimiraos",
+     "url": "https://x.com/NickTimiraos/status/2137309178624397707",
+     "says": "Quotes Trump's attack on the Fed.",
+     "posted": "2026-12-27T22:06:32Z"
+    }
+   ],
+   "confirmed_by": [
+    {
+     "name": "Kalkine, citing CME FedWatch",
+     "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+    },
+    {
+     "name": "Regards of Wall Street, on the minutes and the December rise",
+     "url": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
+    }
+   ],
+   "verification": "confirmed",
+   "why_it_matters": "Higher rates make expensive stocks and crypto less attractive.",
+   "reaction": "The long Treasury bond fund TLT was unchanged on December 28 at $79.67.",
+   "history": {
+    "summary": "In 6 past releases of Fed minutes while rates were rising or about to rise, the long Treasury bond fund TLT's median move was +0.4% on the first day and +2.0% after five more sessions. It rose on the first day in 4 of 6. That gives no support to the idea that such minutes usually hurt bonds.",
+    "cases": [
+     {
+      "date": "2017-01-04",
+      "event": "Minutes of the December 2016 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 0.38,
+      "d1": 1.96,
+      "d5": 2.11,
+      "d20": -0.49
+     },
+     {
+      "date": "2018-01-03",
+      "event": "Minutes of the December 2017 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 0.48,
+      "d1": 0.46,
+      "d5": -1.35,
+      "d20": -3.82
+     },
+     {
+      "date": "2022-01-05",
+      "event": "Minutes of the December 2021 meeting (no rise yet, but rises signalled)",
+      "symbol": "TLT",
+      "d0": -0.54,
+      "d1": -0.29,
+      "d5": -0.48,
+      "d20": -1.82
+     },
+     {
+      "date": "2023-01-04",
+      "event": "Minutes of the December 2022 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 1.37,
+      "d1": 1.79,
+      "d5": 4.16,
+      "d20": 6.76
+     },
+     {
+      "date": "2026-08-19",
+      "event": "Minutes of the July 2026 meeting (no rise yet, but many officials saw higher rates ahead)",
+      "symbol": "TLT",
+      "d0": 1.67,
+      "d1": 0.83,
+      "d5": 2.01,
+      "d20": 0.15
+     },
+     {
+      "date": "2026-10-07",
+      "event": "Minutes of the September 2026 meeting (first rise since 2023)",
+      "symbol": "TLT",
+      "d0": -0.17,
+      "d1": 0.76,
+      "d5": 2.08,
+      "d20": 5.8
+     }
+    ],
+    "limits": "Minutes come out at 2 p.m. Eastern, so the day's move includes hours of trading before them, and early January jobs data affected several of the five-session results. Stocks were mixed: SPY rose on 4 of the 6 days but fell 1.9% on January 5, 2022. A January rise is already about 85% expected."
+   },
+   "challenge": {
+    "news": "The 85% figure is supported by several reports, but it dates from December 24 to 27. The 88% figure in the linked post comes from a betting site and a paid post, not from futures.",
+    "strongest_counter": "If a rise is already 85% expected, it is mostly in prices, so the bigger surprise would be the Fed holding back. The minutes describe a meeting that ended on December 9, so they may tell investors little they do not already know.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n5",
+   "title": "Tesla's fourth-quarter deliveries are due around Saturday",
+   "category": "company",
+   "impact": "medium",
+   "tickers": [
+    "TSLA"
+   ],
+   "what": "Analysts expect about 479,600 deliveries, according to Visible Alpha figures quoted by Electrek, though the bank estimates it lists are all higher. Tesla needs 483,901 to beat its 2023 yearly record. The number is expected around January 2, a Saturday, so stocks would first react on Monday, January 4.",
+   "posts": [
+    {
+     "handle": "SawyerMerritt",
+     "url": "https://x.com/SawyerMerritt/status/2137575080540455159",
+     "says": "Says Tesla reports on Saturday and needs 483,901 for a record year.",
+     "posted": "2026-12-28T15:43:08Z"
+    }
+   ],
+   "confirmed_by": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+    },
+    {
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4685941-tesla-deliveries-preview-europe-strength-puts-the-annual-record-in-sight"
+    }
+   ],
+   "verification": "confirmed",
+   "why_it_matters": "It is the first hard number on Tesla demand for the quarter.",
+   "reaction": "Tesla fell 2.0% to $385.83 on December 28, along with other electric car makers, with no new Tesla announcement behind it.",
+   "history": {
+    "summary": "After the last 5 fourth-quarter delivery reports, Tesla's median move was -2.6% on the first day and -2.3% after five more sessions. It fell on the first day in 4 of 5. The swings were large: from -12.2% to +13.5%.",
+    "cases": [
+     {
+      "date": "2022-01-03",
+      "event": "Q4 2021 deliveries, published Sunday Jan 2: well above forecasts",
+      "symbol": "TSLA",
+      "d0": 13.53,
+      "d1": 8.78,
+      "d5": 0.13,
+      "d20": -11.88
+     },
+     {
+      "date": "2023-01-03",
+      "event": "Q4 2022 deliveries, published over the holiday weekend on Jan 2: below forecasts",
+      "symbol": "TSLA",
+      "d0": -12.24,
+      "d1": -7.74,
+      "d5": -3.52,
+      "d20": 47.27
+     },
+     {
+      "date": "2024-01-02",
+      "event": "Q4 2023 deliveries: slightly above forecasts",
+      "symbol": "TSLA",
+      "d0": -0.02,
+      "d1": -4.04,
+      "d5": -5.44,
+      "d20": -24.63
+     },
+     {
+      "date": "2025-01-02",
+      "event": "Q4 2024 deliveries: below forecasts, first yearly fall",
+      "symbol": "TSLA",
+      "d0": -6.08,
+      "d1": 1.63,
+      "d5": -2.25,
+      "d20": -4.99
+     },
+     {
+      "date": "2026-01-02",
+      "event": "Q4 2025 deliveries: 418,227, below Tesla's own collected forecast of 422,850",
+      "symbol": "TSLA",
+      "d0": -2.59,
+      "d1": 0.43,
+      "d5": -1.05,
+      "d20": -6.21
+     }
+    ],
+    "limits": "Only 5 cases, and the direction mostly followed whether the number beat forecasts: the one clear beat rose 13.5%, the three misses fell. These are also the first trading days of January, when other things move the stock."
+   },
+   "challenge": {
+    "news": "The delivery figures and the record sum are right. Tesla has not confirmed a release date, and it had not yet published its own collected forecast.",
+    "strongest_counter": "The 479,600 forecast may be too low a bar. The five bank estimates listed by Electrek run from 482,500 to 510,000, all above it, so a 'beat' could already be expected. The last time this report came out on a Saturday, in January 2021, the stock rose 3.4% on the Monday.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n6",
+   "title": "Coinbase confirms a Christmas Day theft of company funds",
+   "category": "crypto",
+   "impact": "medium",
+   "tickers": [
+    "ETH/USD",
+    "COIN"
+   ],
+   "what": "Coinbase says a software bug was used to take company money and that customer accounts were not touched. Outside trackers estimate $80 million to $86 million; Coinbase has not given a figure. Trackers say much of it was turned into Ethereum, which had not moved as of December 28.",
+   "posts": [
+    {
+     "handle": "FirstSquawk",
+     "url": "https://x.com/FirstSquawk/status/2137711310381134254",
+     "says": "Evening wrap that lists a Coinbase hack, oil near $80 and Wednesday's Fed minutes.",
+     "posted": "2026-12-29T00:44:27Z"
+    }
+   ],
+   "confirmed_by": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/technology/83131"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/coinbase-christmas-hack-86-million-estimate-operating-profit"
+    },
+    {
+     "name": "CryptoNews.net",
+     "url": "https://cryptonews.net/news/security/33957097/"
+    }
+   ],
+   "verification": "confirmed",
+   "why_it_matters": "It tests trust in the largest US crypto exchange. The stolen Ethereum could also be sold.",
+   "reaction": "Coinbase shares fell 3.6% to $98.08 on December 28. Ethereum closed the day (midnight UTC) at $1,574.69, down 0.3%.",
+   "history": {
+    "summary": "After 5 past thefts at large crypto exchanges, Ethereum's median move was +0.5% on the first day and +0.3% five days later. Only the Bybit theft, which was almost all Ethereum, was followed by a sharp drop: -14.6% after five days.",
+    "cases": [
+     {
+      "date": "2018-01-26",
+      "event": "Coincheck lost about $530 million of the NEM coin",
+      "symbol": "ETH/USD",
+      "d0": 0.53,
+      "d1": 6.74,
+      "d5": 5.02,
+      "d20": -13.46
+     },
+     {
+      "date": "2019-05-08",
+      "event": "Binance lost about $40 million of bitcoin and covered it itself (disclosed late on May 7)",
+      "symbol": "ETH/USD",
+      "d0": 1.11,
+      "d1": 1.17,
+      "d5": 16.13,
+      "d20": 60.59
+     },
+     {
+      "date": "2020-09-26",
+      "event": "KuCoin lost well over $200 million in several coins",
+      "symbol": "ETH/USD",
+      "d0": 0.6,
+      "d1": 1.6,
+      "d5": 0.34,
+      "d20": 3.85
+     },
+     {
+      "date": "2025-02-21",
+      "event": "Bybit lost about $1.5 billion, almost all in Ethereum",
+      "symbol": "ETH/USD",
+      "d0": -2.77,
+      "d1": 0.92,
+      "d5": -14.61,
+      "d20": -31.9
+     },
+     {
+      "date": "2026-09-25",
+      "event": "Bitget lost about $350 million (transfers spotted Sep 24, 18:31 UTC; first full day after)",
+      "symbol": "ETH/USD",
+      "d0": 0.13,
+      "d1": 0.31,
+      "d5": -0.08,
+      "d20": -9.15
+     }
+    ],
+    "limits": "All 5 thefts were bigger than the estimate for Coinbase except Binance in 2019, and the later moves mostly followed the wider crypto market. Ethereum rose 1.8% on December 25, the day of the theft."
+   },
+   "challenge": {
+    "news": "Coinbase confirmed the theft and says only company money was taken. The size, and the swap into Ethereum, come from outside trackers and not from Coinbase.",
+    "strongest_counter": "This may barely matter for Ethereum. Swapping stolen dollars into Ethereum means buying it, and the price rose on the day of the theft. Coinbase shares fell along with other crypto stocks, so the hack may not be the main reason.",
+    "verdict": "weakened"
+   }
+  }
+ ],
+ "predictions": [
+  {
+   "id": "2026-12-28-close-p1",
+   "item_id": "n5",
+   "symbol": "TSLA",
+   "category": "company",
+   "claim": "Tesla closes below $370 on January 4",
+   "rule": {
+    "type": "close_below",
+    "level": 370.0
+   },
+   "due": "2027-01-04",
+   "days": 4,
+   "ref_price": 385.83,
+   "base_rate": 0.222,
+   "p_initial": 0.28,
+   "why": "January 4 is the first trading day after the delivery report, so a big move is more likely than in a normal week. Tesla fell on the first day after 4 of the last 5 fourth-quarter reports, but only 2 of those falls were bigger than the 4.1% needed here. Five cases are few, so the move from the base rate is small.",
+   "wrong_if": "Deliveries clearly beat the roughly 479,600 analysts expect, or Tesla rallies before the report.",
+   "p_raw": 0.25,
+   "skeptic": "Cut from 28% to 25%. The base rate checks out at 22%, but bank estimates sit above the quoted forecast, so a clear miss looks less likely, and five past cases are too few to lean on.",
+   "p": 0.25,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-28-close-p2",
+   "item_id": "n1",
+   "symbol": "NVDA",
+   "category": "policy",
+   "claim": "Nvidia closes above $140 on January 5",
+   "rule": {
+    "type": "close_above",
+    "level": 140.0
+   },
+   "due": "2027-01-05",
+   "days": 5,
+   "ref_price": 141.85,
+   "base_rate": 0.674,
+   "p_initial": 0.64,
+   "why": "The chip law has been known since before Christmas, and Nvidia was flat on December 28, so most of it looks priced in. The small cut is for the chance that China retaliates once the law starts on January 1.",
+   "wrong_if": "China answers with rare earth limits or steps against Nvidia, or chip stocks fall for another reason.",
+   "p_raw": 0.64,
+   "skeptic": "Left at 64%. The base rate checks out at 67%, or 63% using only prices since 2025, and the cushion is just 1.3%, less than Nvidia moves on a typical day lately (about 2%).",
+   "p": 0.64,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-28-close-p3",
+   "item_id": "n6",
+   "symbol": "ETH/USD",
+   "category": "crypto",
+   "claim": "Ethereum closes above $1,500 on January 4 (midnight UTC)",
+   "rule": {
+    "type": "close_above",
+    "level": 1500.0
+   },
+   "due": "2027-01-04",
+   "days": 7,
+   "ref_price": 1574.69,
+   "base_rate": 0.725,
+   "p_initial": 0.73,
+   "why": "The news barely changes the odds. The Coinbase theft is small next to most past cases, and Ethereum's median move five days after those was only +0.3%. The price has edged up to about $1,583 since the last close.",
+   "wrong_if": "The thief sells the stolen Ethereum quickly, or the wider crypto market drops about 5%.",
+   "p_raw": 0.73,
+   "skeptic": "Left at 73%. The base rate checks out and the theft is too small to change it, though Ethereum already dipped to about $1,522 on December 28.",
+   "p": 0.73,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-28-close-p4",
+   "item_id": "n2",
+   "symbol": "USO",
+   "category": "geopolitics",
+   "claim": "The oil fund USO closes above $140 on January 5",
+   "rule": {
+    "type": "close_above",
+    "level": 140.0
+   },
+   "due": "2027-01-05",
+   "days": 5,
+   "ref_price": 135.5,
+   "base_rate": 0.247,
+   "p_initial": 0.31,
+   "why": "USO was higher five sessions after all 6 past Gulf attacks we checked, and it needs 3.3% here. Those were mostly bigger shocks, picked because they were well known. Oil rose only slightly after the second strike, so the increase is modest.",
+   "wrong_if": "Tankers keep passing without a larger attack, or talks calm the strait.",
+   "p_raw": 0.27,
+   "skeptic": "Cut from 31% to 27%. The six past cases were picked because they were big; after ships were attacked on December 24 the fund fell, and oil barely moved on this news.",
+   "p": 0.27,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-28-close-p5",
+   "item_id": "n4",
+   "symbol": "TLT",
+   "category": "fed",
+   "claim": "The long Treasury bond fund TLT closes above $80 on December 31",
+   "rule": {
+    "type": "close_above",
+    "level": 80.0
+   },
+   "due": "2026-12-31",
+   "days": 3,
+   "ref_price": 79.67,
+   "base_rate": 0.376,
+   "p_initial": 0.4,
+   "why": "TLT rose on the day of 4 of 6 similar Fed minutes, with a median gain of 0.4%, about what is needed here. A January rate rise is already seen as about 85% likely, which leaves less room for a bad surprise. Six cases are few, so the change is small.",
+   "wrong_if": "The minutes point to more or faster rate rises than expected, or unusually low jobless claims push yields up.",
+   "p_raw": 0.4,
+   "skeptic": "Left at 40%. Bonds were up at least 0.4% two days after 5 of 6 similar minutes, but those were helped by early January data, and the Fed's own forecasts point to more rises.",
+   "p": 0.4,
+   "made_at": "2026-12-28T21:23:36-08:00",
+   "report_id": "2026-12-28-close",
+   "k_used": 1.0,
+   "status": "open"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-30",
+   "time": "11:00 AM Pacific",
+   "event": "Minutes of the December Fed meeting",
+   "why": "Shows how firm officials are on another rate rise in January"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "5:30 AM Pacific",
+   "event": "Weekly jobless claims",
+   "why": "Few claims would support another rate rise"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "event": "US markets closed. The AI chip export law takes effect",
+   "why": "Watch for China's answer over the long weekend"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "event": "Tesla fourth-quarter deliveries (expected)",
+   "why": "Analysts expect about 479,600"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "event": "First trading day of 2027",
+   "why": "First reaction to Tesla's number and to any weekend news"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "11:00 AM Pacific",
+   "event": "Fed decision",
+   "why": "Markets saw about an 85% chance of a rise as of December 27"
+  }
+ ],
+ "coverage": {
+  "accounts_checked": [
+   "@DeItaone",
+   "@FirstSquawk",
+   "@financialjuice",
+   "@LiveSquawk",
+   "@unusual_whales",
+   "@KobeissiLetter",
+   "@zerohedge",
+   "@NickTimiraos",
+   "@federalreserve",
+   "@USTreasury",
+   "@WhiteHouse",
+   "@realDonaldTrump",
+   "@Reuters",
+   "@business",
+   "@spectatorindex",
+   "@sentdefender",
+   "@muddywatersre",
+   "@CitronResearch",
+   "@HindenburgRes",
+   "@CulperResearch",
+   "@FuzzyPandaShort",
+   "@sprucepointcap",
+   "@michaeljburry",
+   "@BillAckman",
+   "@Carl_C_Icahn",
+   "@DanielSLoeb1",
+   "@CathieDWood",
+   "@WhaleWisdom",
+   "@StockMKTNewz",
+   "@wallstengine",
+   "@CNBC",
+   "@SawyerMerritt",
+   "@WatcherGuru"
+  ],
+  "accounts_failed": [
+   "@GrizzlyReports",
+   "@TheBlock__"
+  ],
+  "notes": "This was the first run and also a test of which accounts are useful, so later reports read about ten. No new report from a short seller or large investor on a stock was found for December 26 to 28. The scout for Tesla, Nvidia and Ethereum did not finish, so the lead covered those three with fewer X accounts."
+ }
+}
