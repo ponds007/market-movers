@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-29-close",
+   "date": "2026-12-29",
+   "session": "close",
+   "published_at": "2026-12-29T14:28:48-08:00",
+   "headline": "A weak US note sale leaves bonds little changed, while chip stocks lead a small fall",
+   "items": 4,
+   "high": 2
+  },
+  {
    "id": "2026-12-29-preopen",
    "date": "2026-12-29",
    "session": "preopen",

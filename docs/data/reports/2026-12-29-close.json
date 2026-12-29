@@ -1,0 +1,694 @@
+{
+ "id": "2026-12-29-close",
+ "date": "2026-12-29",
+ "session": "close",
+ "published_at": "2026-12-29T14:28:48-08:00",
+ "headline": "A weak US note sale leaves bonds little changed, while chip stocks lead a small fall",
+ "summary": "The Treasury sold $44 billion of 7-year notes on Tuesday, and bids were the lowest compared with the amount on offer since December 2021. Bonds dipped and recovered within an hour, and the 10-year yield ended near 5.07%, where it was in the morning. The S&P 500 fund slipped 0.3%, while chip stocks fell 1.7% and Nvidia 1.2%. Oil fell as well, even though two tankers were hit near Oman on Monday.",
+ "market": [
+  {
+   "symbol": "SPY",
+   "label": "S&P 500 fund (SPY)",
+   "price": 736.27,
+   "change_pct": -0.31,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "QQQ",
+   "label": "Nasdaq 100 fund (QQQ)",
+   "price": 674.72,
+   "change_pct": -0.58,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "SMH",
+   "label": "Chip fund (SMH)",
+   "price": 444.03,
+   "change_pct": -1.74,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "USO",
+   "label": "Oil fund (USO)",
+   "price": 133.13,
+   "change_pct": -1.75,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "GLD",
+   "label": "Gold fund (GLD)",
+   "price": 324.24,
+   "change_pct": -1.45,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "TLT",
+   "label": "Long bonds (TLT)",
+   "price": 79.45,
+   "change_pct": -0.28,
+   "asof": "2026-12-29T16:00:00-05:00"
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "TSLA",
+   "label": "Tesla",
+   "price": 384.24,
+   "change_pct": -0.41,
+   "asof": "2026-12-29T16:00:00-05:00",
+   "note": "Tesla's investor page showed no collected delivery forecast for the fourth quarter as of 12:37 PM Pacific. The delivery report is expected around Saturday, January 2. Our open prediction is about a close below $370 on January 4."
+  },
+  {
+   "symbol": "NVDA",
+   "label": "Nvidia",
+   "price": 140.11,
+   "change_pct": -1.23,
+   "asof": "2026-12-29T16:00:00-05:00",
+   "note": "Fell with other chip stocks. Reports link it to the coming ban on AI chip sales to China, but we found no single new cause. It is now just above the $140 level in our open prediction for January 5."
+  },
+  {
+   "symbol": "ETH/USD",
+   "label": "Ethereum",
+   "price": 1544.28,
+   "change_pct": -1.93,
+   "asof": "2026-12-29T14:24:00-08:00",
+   "note": "Down 1.9% since midnight UTC, and the day ends at 4:00 PM Pacific. Bitcoin was down about as much this morning. We found no clear cause. Our open prediction needs a close above $1,500 on January 4."
+  }
+ ],
+ "items": [
+  {
+   "id": "n1",
+   "title": "The last big US note sale of the year is weak, but bonds recover",
+   "category": "macro",
+   "impact": "high",
+   "tickers": [
+    "TLT",
+    "SPY",
+    "QQQ"
+   ],
+   "what": "The Treasury sold $44 billion of 7-year notes on December 29 at a yield of 4.985%, about 0.015 points above what traders expected just before the sale. Bids were 2.30 times the amount on offer, the lowest for this note since December 2021. The group that includes foreign buyers took 50.5%, reported as its smallest share since February 2021. But investors bidding directly took 34.0%, the most since this note returned in 2009.",
+   "why_it_matters": "If buyers want higher yields to lend to the US, loans get dearer and expensive stocks look less attractive.",
+   "posts": [
+    {
+     "handle": "DeItaone",
+     "url": "https://x.com/DeItaone/status/2137971366670602245",
+     "posted": "2026-12-29T17:57:50Z",
+     "says": "Minutes before the sale: a trader paid about $9.4 million for options that gain if 10-year yields fall by January 22. One bet, not proof of a trend."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "TheStreet Pro",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43922"
+    },
+    {
+     "name": "Stock Titan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "name": "The Daily Letter",
+     "url": "https://dailyletter.us/story/seven-year-notes-draw-weakest-demand-since-2021-treasury-pays-4-985-percent"
+    },
+    {
+     "name": "The Circuitry, summarizing Reuters",
+     "url": "https://thecircuitry.to/article/sp-500-falls-034-to-739340-as-ai-worries-and-yields-weigh-my983ehm"
+    }
+   ],
+   "reaction": "The 10-year yield had already touched about 5.10% before the sale. It was 5.068% in the morning and 5.068% again after the close, against 5.036% on Monday. The long bond fund TLT dipped to about $79.28 just after the sale, was back near $79.40 within about 45 minutes and closed down 0.3% at $79.45. The S&P 500 fund SPY fell 0.3%.",
+   "history": {
+    "summary": "On the day of 5 past weak sales, TLT's median move was -1.6% and SPY fell every time, with a median of -0.8%. Five sessions later TLT was lower than before the sale in 4 of 5 (median -1.0%), while SPY was close to flat (median -0.2%).",
+    "cases": [
+     {
+      "date": "2021-11-10",
+      "event": "Weak 30-year bond sale, on the day of a high inflation report",
+      "symbol": "TLT",
+      "d0": -1.83,
+      "d1": -1.97,
+      "d5": -3.11,
+      "d20": -1.15
+     },
+     {
+      "date": "2021-11-10",
+      "event": "Weak 30-year bond sale, on the day of a high inflation report",
+      "symbol": "SPY",
+      "d0": -0.8,
+      "d1": -0.77,
+      "d5": 0.16,
+      "d20": -0.22
+     },
+     {
+      "date": "2025-05-21",
+      "event": "Weak 20-year bond sale, amid worry over a tax bill",
+      "symbol": "TLT",
+      "d0": -1.71,
+      "d1": -1.19,
+      "d5": 0.84,
+      "d20": 1.24
+     },
+     {
+      "date": "2025-05-21",
+      "event": "Weak 20-year bond sale, amid worry over a tax bill",
+      "symbol": "SPY",
+      "d0": -1.69,
+      "d1": -1.65,
+      "d5": -0.47,
+      "d20": 0.24
+     },
+     {
+      "date": "2026-03-26",
+      "event": "Slightly weak 7-year sale while oil prices rose",
+      "symbol": "TLT",
+      "d0": -0.84,
+      "d1": -1.38,
+      "d5": -0.06,
+      "d20": -0.15
+     },
+     {
+      "date": "2026-03-26",
+      "event": "Slightly weak 7-year sale while oil prices rose",
+      "symbol": "SPY",
+      "d0": -1.79,
+      "d1": -3.46,
+      "d5": -0.15,
+      "d20": 8.7
+     },
+     {
+      "date": "2026-04-28",
+      "event": "7-year sale only a little weaker than expected",
+      "symbol": "TLT",
+      "d0": 0.1,
+      "d1": -0.67,
+      "d5": -0.99,
+      "d20": -1.14
+     },
+     {
+      "date": "2026-04-28",
+      "event": "7-year sale only a little weaker than expected",
+      "symbol": "SPY",
+      "d0": -0.49,
+      "d1": -0.5,
+      "d5": 1.2,
+      "d20": 4.93
+     },
+     {
+      "date": "2026-09-23",
+      "event": "Weak 5-year sale, 10-year yield jumped to 5.12%",
+      "symbol": "TLT",
+      "d0": -1.58,
+      "d1": -2.85,
+      "d5": -4.86,
+      "d20": -1.85
+     },
+     {
+      "date": "2026-09-23",
+      "event": "Weak 5-year sale, 10-year yield jumped to 5.12%",
+      "symbol": "SPY",
+      "d0": -0.72,
+      "d1": -0.8,
+      "d5": -1.39,
+      "d20": -0.04
+     }
+    ],
+    "limits": "Five cases, chosen partly because the sales were in the news. Other events moved markets on the same days, such as an inflation report in 2021 and rising oil in March 2026. Today's fall in TLT was much smaller than in most of them."
+   },
+   "challenge": {
+    "news": "The sale figures hold up in several news reports, but the Treasury's own result page was not opened. That the sale moved markets for more than a few minutes is not shown.",
+    "strongest_counter": "The sale hardly mattered by the end of the day. The 10-year yield was 5.068% three hours before it and 5.068% after the close, and the bond fund TLT won back its dip in under an hour. Investors bidding directly took a record share, so there were buyers in a thin holiday week.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n2",
+   "title": "Chip stocks fall 1.7%. Separately, Google says AI code was copied",
+   "category": "company",
+   "impact": "high",
+   "tickers": [
+    "NVDA",
+    "SMH",
+    "MU",
+    "GOOGL",
+    "MP"
+   ],
+   "what": "Chip stocks fell for a mix of reasons that reports explain differently: the coming limits on sales to China, or competition from the Chinese memory maker CXMT. Micron fell 4.5%. The US bill banning top AI chip sales to China is due to become law on January 1, and China's foreign ministry threatened countermeasures again on Monday, with no concrete step reported. Separately, Google said a hacker copied code from two of its Gemini AI models. It did not say who did it. Its parent Alphabet fell 1.6%.",
+   "why_it_matters": "Chip and AI companies weigh heavily in US stock indexes, and China's answer could reach other industries through rare earths.",
+   "posts": [
+    {
+     "handle": "wallstengine",
+     "url": "https://x.com/wallstengine/status/2137986263693263028",
+     "posted": "2026-12-29T18:57:01Z",
+     "says": "A point the other way: Amazon will charge 10% more from January 7 to rent out an Nvidia chip, a sign of strong demand. We found no second source."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "AP via Washington Times on the chip bill",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+    },
+    {
+     "name": "Stock Titan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "name": "TheStreet Pro",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43922"
+    },
+    {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/united-states/stock-market"
+    }
+   ],
+   "reaction": "At the close the chip fund SMH was down 1.7%, Nvidia 1.2% at $140.11, Micron 4.5% and Alphabet 1.6%. Rare earth miner MP Materials rose 1.6% to $42.77.",
+   "history": {
+    "summary": "This shows what followed when China did act. After 6 past Chinese moves against US chip firms or on key minerals, SMH fell on the first day in 4 of 6 (median -1.0%) and was higher five sessions later in 4 of 6 (median +1.8%). MP Materials rose on the first day in 5 of 6.",
+    "cases": [
+     {
+      "date": "2023-05-22",
+      "event": "China barred Micron chips from key infrastructure (weekend news)",
+      "symbol": "SMH",
+      "d0": -0.08,
+      "d1": -1.52,
+      "d5": 11.08,
+      "d20": 12.03
+     },
+     {
+      "date": "2023-07-05",
+      "event": "China announced limits on gallium and germanium exports (July 3, before a holiday)",
+      "symbol": "SMH",
+      "d0": -1.89,
+      "d1": -3.05,
+      "d5": 0.59,
+      "d20": 0.68
+     },
+     {
+      "date": "2024-12-03",
+      "event": "China banned exports of gallium, germanium and antimony to the US, a day after new US chip limits",
+      "symbol": "SMH",
+      "d0": 0.22,
+      "d1": 1.92,
+      "d5": -3.22,
+      "d20": -1.24
+     },
+     {
+      "date": "2025-02-04",
+      "event": "China limited exports of five metals as US tariffs began",
+      "symbol": "SMH",
+      "d0": 1.13,
+      "d1": 3.5,
+      "d5": 4.64,
+      "d20": -3.93
+     },
+     {
+      "date": "2025-04-04",
+      "event": "China limited exports of rare earths, amid the April tariff crash",
+      "symbol": "SMH",
+      "d0": -7.55,
+      "d1": -5.46,
+      "d5": 2.94,
+      "d20": 11.27
+     },
+     {
+      "date": "2025-10-10",
+      "event": "China widened rare earth limits (Oct 9), then Trump threatened new tariffs",
+      "symbol": "SMH",
+      "d0": -5.76,
+      "d1": -1.58,
+      "d5": -0.69,
+      "d20": 0.84
+     },
+     {
+      "date": "2023-05-22",
+      "event": "China barred Micron chips from key infrastructure (weekend news)",
+      "symbol": "MP",
+      "d0": 2.59,
+      "d1": 3.43,
+      "d5": -0.75,
+      "d20": 2.87
+     },
+     {
+      "date": "2023-07-05",
+      "event": "China announced limits on gallium and germanium exports (July 3, before a holiday)",
+      "symbol": "MP",
+      "d0": 6.0,
+      "d1": 4.92,
+      "d5": 10.15,
+      "d20": -4.32
+     },
+     {
+      "date": "2024-12-03",
+      "event": "China banned exports of gallium, germanium and antimony to the US, a day after new US chip limits",
+      "symbol": "MP",
+      "d0": 11.05,
+      "d1": 1.54,
+      "d5": -6.1,
+      "d20": -21.24
+     },
+     {
+      "date": "2025-02-04",
+      "event": "China limited exports of five metals as US tariffs began",
+      "symbol": "MP",
+      "d0": 10.08,
+      "d1": 5.98,
+      "d5": 11.07,
+      "d20": 15.43
+     },
+     {
+      "date": "2025-04-04",
+      "event": "China limited exports of rare earths, amid the April tariff crash",
+      "symbol": "MP",
+      "d0": -7.09,
+      "d1": -3.34,
+      "d5": -8.62,
+      "d20": 1.53
+     },
+     {
+      "date": "2025-10-10",
+      "event": "China widened rare earth limits (Oct 9), then Trump threatened new tariffs",
+      "symbol": "MP",
+      "d0": 8.37,
+      "d1": 31.5,
+      "d5": 11.76,
+      "d20": -18.94
+     }
+    ],
+    "limits": "China has threatened but not acted now, so these cases may not apply. US tariffs drove much of April and October 2025, and Nvidia's results lifted chip stocks in May 2023. We have no fair past cases for stolen AI code."
+   },
+   "challenge": {
+    "news": "The falls are real, but the reasons are reporters' explanations and they differ. Google's account is its own; it has not named who copied the code.",
+    "strongest_counter": "The chip bill was known days ago, so it is a weak reason for a fall today. Chip stocks have often moved 3% or more in a day this month, so a 1.7% fall is ordinary. China has made threats but announced no step.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n3",
+   "title": "Oil falls although tankers were hit and the US struck Cuba",
+   "category": "geopolitics",
+   "impact": "medium",
+   "tickers": [
+    "USO"
+   ],
+   "what": "US oil fell about 1.5% to near $78.70 a barrel on December 29, a day after two tankers were struck near Oman. An industry survey then showed US crude stocks up 8.5 million barrels, when a fall was expected. Cuba cut diplomatic ties with the US on Monday. At the UN Security Council the US ambassador defended the December 28 strike on Cuba. We found no report of a second US strike, and talks with Iran are stalled.",
+   "why_it_matters": "Traders are acting as if the oil will keep flowing, so a real blockage would come as a bigger surprise.",
+   "posts": [
+    {
+     "handle": "FirstSquawk",
+     "url": "https://x.com/FirstSquawk/status/2138028744464077155",
+     "posted": "2026-12-29T21:45:49Z",
+     "says": "Industry survey: US crude stocks rose 8.5 million barrels, against a forecast fall of 2.1 million."
+    },
+    {
+     "handle": "Reuters",
+     "url": "https://x.com/Reuters/status/2138032326470775189",
+     "posted": "2026-12-29T22:00:04Z",
+     "says": "The US ambassador told the Security Council that President Trump did his duty by striking Cuba's drone and missile program."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "Trading Economics: oil",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    },
+    {
+     "name": "Stock Titan: tankers, Cuba and the UN meeting",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "name": "investingLive on the two tankers",
+     "url": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/"
+    },
+    {
+     "name": "The Circuitry on Cuba cutting ties",
+     "url": "https://thecircuitry.to/article/sp-500-falls-034-to-739340-as-ai-worries-and-yields-weigh-my983ehm"
+    }
+   ],
+   "reaction": "The oil fund USO closed down 1.7% at $133.13. The stock survey came out after the close, so it is not in that price.",
+   "history": {
+    "summary": "After 3 larger attacks on shipping this year, USO rose 3.9% to 5.5% on the first day. After the 2 most recent ones, on December 24 and 28, it fell on the first day.",
+    "cases": [
+     {
+      "date": "2026-07-07",
+      "event": "Three commercial ships struck near the Strait of Hormuz",
+      "symbol": "USO",
+      "d0": 4.38,
+      "d1": 7.53,
+      "d5": 15.16,
+      "d20": 10.95
+     },
+     {
+      "date": "2026-09-01",
+      "event": "Two supertankers struck, just after US strikes on Iran resumed",
+      "symbol": "USO",
+      "d0": 5.46,
+      "d1": 5.57,
+      "d5": 12.17,
+      "d20": 8.95
+     },
+     {
+      "date": "2026-12-16",
+      "event": "At least eight tankers hit in about 24 hours",
+      "symbol": "USO",
+      "d0": 3.89,
+      "d1": 6.77,
+      "d5": 7.91,
+      "d20": null
+     },
+     {
+      "date": "2026-12-24",
+      "event": "More attacks on shipping before the holiday",
+      "symbol": "USO",
+      "d0": -1.05,
+      "d1": -1.43,
+      "d5": null,
+      "d20": null
+     },
+     {
+      "date": "2026-12-28",
+      "event": "Two tankers struck near Oman",
+      "symbol": "USO",
+      "d0": -0.38,
+      "d1": -2.12,
+      "d5": null,
+      "d20": null
+     }
+    ],
+    "limits": "Only 5 cases, all from the same conflict, and the last two are too recent for later results. Attacks differ in size, and other oil news came at the same time."
+   },
+   "challenge": {
+    "news": "The price fall, the UN meeting and the December 28 strikes are supported, but one linked article is about earlier attacks. The rise in oil stocks comes from an industry survey, not the official count.",
+    "strongest_counter": "Oil may be falling for reasons that have nothing to do with calm about the attacks: a stronger dollar and forecasts of too much oil next year. If so, the price does not show that traders think the shipping route is safe.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n4",
+   "title": "Tesla: delivery number due around Saturday, still no forecast from the company",
+   "category": "company",
+   "impact": "medium",
+   "tickers": [
+    "TSLA"
+   ],
+   "what": "Tesla had not posted its own collected analyst forecast for the fourth quarter on its investor page by midday on December 29. For the third quarter it did so on September 29. In China, rival BYD started a free city driver assistance update on December 27. It comes in batches through February and can reach more than 3 million cars.",
+   "why_it_matters": "The delivery number decides whether Tesla beats its 2023 yearly record, and stocks can first react on Monday, January 4.",
+   "posts": [
+    {
+     "handle": "SawyerMerritt",
+     "url": "https://x.com/SawyerMerritt/status/2137575080540455159",
+     "says": "Says Tesla reports on Saturday and needs 483,901 for a record year. He holds the stock.",
+     "posted": "2026-12-28T15:43:08Z"
+    }
+   ],
+   "verification": "reported",
+   "confirmed_by": [
+    {
+     "name": "Tesla investor relations",
+     "url": "https://ir.tesla.com/press"
+    },
+    {
+     "name": "CarNewsChina: BYD's free update",
+     "url": "https://carnewschina.com/2026/12/29/byd-free-update-sparks-china-adas-war-tesla-xpeng-huawei/"
+    },
+    {
+     "name": "Electrek: delivery forecasts",
+     "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+    }
+   ],
+   "reaction": "Tesla closed down 0.4% at $384.24, after falling 2.0% on December 28.",
+   "history": {
+    "summary": "After the last 5 fourth-quarter delivery reports, Tesla's median move was -2.6% on the first day and -2.3% after five more sessions. It fell on the first day in 4 of 5, and the first-day moves ranged from -12.2% to +13.5%.",
+    "cases": [
+     {
+      "date": "2022-01-03",
+      "event": "Q4 2021 deliveries, published Sunday Jan 2: well above forecasts",
+      "symbol": "TSLA",
+      "d0": 13.53,
+      "d1": 8.78,
+      "d5": 0.13,
+      "d20": -11.88
+     },
+     {
+      "date": "2023-01-03",
+      "event": "Q4 2022 deliveries, published over the holiday weekend on Jan 2: below forecasts",
+      "symbol": "TSLA",
+      "d0": -12.24,
+      "d1": -7.74,
+      "d5": -3.52,
+      "d20": 47.27
+     },
+     {
+      "date": "2024-01-02",
+      "event": "Q4 2023 deliveries: slightly above forecasts",
+      "symbol": "TSLA",
+      "d0": -0.02,
+      "d1": -4.04,
+      "d5": -5.44,
+      "d20": -24.63
+     },
+     {
+      "date": "2025-01-02",
+      "event": "Q4 2024 deliveries: below forecasts, first yearly fall",
+      "symbol": "TSLA",
+      "d0": -6.08,
+      "d1": 1.63,
+      "d5": -2.25,
+      "d20": -4.99
+     },
+     {
+      "date": "2026-01-02",
+      "event": "Q4 2025 deliveries: 418,227, below Tesla's own collected forecast of 422,850",
+      "symbol": "TSLA",
+      "d0": -2.59,
+      "d1": 0.43,
+      "d5": -1.05,
+      "d20": -6.21
+     }
+    ],
+    "limits": "Five cases, with very different results against forecasts. The report itself has not come out yet."
+   },
+   "challenge": {
+    "news": "Tesla's investor page, in a copy from 12:37 PM Pacific on December 29, still showed no fourth-quarter forecast; it could have appeared since. The Tilson recommendation rests on one X account.",
+    "strongest_counter": "There is little new here today. Tesla fell only 0.4%, the missing forecast says nothing about sales, and the past first-day moves ran from -12% to +14%, so they give no useful direction.",
+    "verdict": "stands"
+   }
+  }
+ ],
+ "predictions": [
+  {
+   "id": "2026-12-29-close-p1",
+   "item_id": "n1",
+   "symbol": "TLT",
+   "category": "macro",
+   "claim": "The long Treasury bond fund TLT closes below $79 on January 7",
+   "rule": {
+    "type": "close_below",
+    "level": 79.0
+   },
+   "due": "2027-01-07",
+   "days": 6,
+   "ref_price": 79.45,
+   "base_rate": 0.394,
+   "p_initial": 0.42,
+   "p_raw": 0.38,
+   "skeptic": "Bonds recovered from the weak sale within an hour, so it gives little reason to go above the usual rate of 39%. In past periods when TLT moved about as much as now, it fell this far only 36% of the time.",
+   "why": "TLT was lower five sessions after 4 of 5 past weak sales, and a fall of 0.6% is enough here. The increase is small because the cases are few, bonds steadied after the sale, and TLT rose on the day of 4 of 6 similar Fed minutes, which come out on Wednesday.",
+   "wrong_if": "The Fed minutes calm worries about more rate rises, or weak January data brings bond buyers back.",
+   "p": 0.38,
+   "made_at": "2026-12-29T14:28:48-08:00",
+   "report_id": "2026-12-29-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-29-close-p2",
+   "item_id": "n2",
+   "symbol": "SMH",
+   "category": "policy",
+   "claim": "The chip fund SMH closes below $430 on January 6",
+   "rule": {
+    "type": "close_below",
+    "level": 430.0
+   },
+   "due": "2027-01-06",
+   "days": 5,
+   "ref_price": 444.03,
+   "base_rate": 0.164,
+   "p_initial": 0.21,
+   "p_raw": 0.25,
+   "skeptic": "The usual rate of 16% is too low for now, because chip stocks are swinging far more than normal. In similar jumpy periods a fall this large came 25% of the time; the China story itself adds little, since chip stocks were higher after 4 of 6 past Chinese moves.",
+   "why": "This needs a fall of 3.2%. Chip stocks have swung more lately: using only prices since 2025, the usual rate is 22.5%, not 16.4%. China may also answer the chip law after January 1, although chip stocks were higher five sessions after 4 of 6 past Chinese moves.",
+   "wrong_if": "China holds back, or buyers return to chip stocks in the new year.",
+   "p": 0.25,
+   "made_at": "2026-12-29T14:28:48-08:00",
+   "report_id": "2026-12-29-close",
+   "k_used": 1.0,
+   "status": "open"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-30",
+   "time": "6:45 AM Pacific",
+   "event": "Chicago business survey for December",
+   "why": "A strong number would support higher rates"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:00 AM Pacific",
+   "event": "US limit on airline flights through part of Cuba's airspace is set to end",
+   "why": "It has been extended before, so another extension alone would say little"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:00 AM Pacific",
+   "event": "Minutes of the December Fed meeting",
+   "why": "Shows how firm officials are on another rate rise in January"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "5:30 AM Pacific",
+   "event": "Weekly jobless claims",
+   "why": "Few claims would support another rate rise"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "event": "US markets closed. The AI chip export bill is due to become law",
+   "why": "Watch for China's answer over the long weekend"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "event": "Tesla fourth-quarter deliveries (expected)",
+   "why": "One average is 479,600, and bank forecasts run from 482,500 to 510,000"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "event": "First trading day of 2027",
+   "why": "First reaction to Tesla's number and to any weekend news"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "11:00 AM Pacific",
+   "event": "Fed decision",
+   "why": "Markets see an over 80% chance of a rise"
+  }
+ ],
+ "coverage": {
+  "accounts_checked": [
+   "@Reuters",
+   "@FirstSquawk",
+   "@DeItaone",
+   "@NickTimiraos",
+   "@wallstengine",
+   "@SawyerMerritt",
+   "@TheBlockCo",
+   "@michaeljburry",
+   "@BillAckman",
+   "@DanielTNiles"
+  ],
+  "accounts_failed": [],
+  "notes": "All ten core X accounts opened, signed out, showing about five recent posts each. @CNBC and @DanielSLoeb1 were left out to save usage. Burry, Ackman, Niles and Timiraos posted nothing new today about stocks, stakes or the Fed. The newest large-investor filing we found is not from today: Berkshire Hathaway bought about 3.8 million Delta Air Lines shares on December 16 to 18 and held about 10.6%. The Treasury's own page with the sale result could not be opened, so those figures come from news sites. The skeptic made 12 corrections before publishing."
+ }
+}

@@ -148,6 +148,60 @@
    "made_at": "2026-12-29T05:52:22-08:00",
    "report_id": "2026-12-29-preopen",
    "k_used": 1.0,
+   "status": "hit",
+   "outcome_price": 79.45,
+   "brier": 0.1444,
+   "brier_base": 0.1303,
+   "brier_initial": 0.1849
+  },
+  {
+   "id": "2026-12-29-close-p1",
+   "item_id": "n1",
+   "symbol": "TLT",
+   "category": "macro",
+   "claim": "The long Treasury bond fund TLT closes below $79 on January 7",
+   "rule": {
+    "type": "close_below",
+    "level": 79.0
+   },
+   "due": "2027-01-07",
+   "days": 6,
+   "ref_price": 79.45,
+   "base_rate": 0.394,
+   "p_initial": 0.42,
+   "p_raw": 0.38,
+   "skeptic": "Bonds recovered from the weak sale within an hour, so it gives little reason to go above the usual rate of 39%. In past periods when TLT moved about as much as now, it fell this far only 36% of the time.",
+   "why": "TLT was lower five sessions after 4 of 5 past weak sales, and a fall of 0.6% is enough here. The increase is small because the cases are few, bonds steadied after the sale, and TLT rose on the day of 4 of 6 similar Fed minutes, which come out on Wednesday.",
+   "wrong_if": "The Fed minutes calm worries about more rate rises, or weak January data brings bond buyers back.",
+   "p": 0.38,
+   "made_at": "2026-12-29T14:28:48-08:00",
+   "report_id": "2026-12-29-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-29-close-p2",
+   "item_id": "n2",
+   "symbol": "SMH",
+   "category": "policy",
+   "claim": "The chip fund SMH closes below $430 on January 6",
+   "rule": {
+    "type": "close_below",
+    "level": 430.0
+   },
+   "due": "2027-01-06",
+   "days": 5,
+   "ref_price": 444.03,
+   "base_rate": 0.164,
+   "p_initial": 0.21,
+   "p_raw": 0.25,
+   "skeptic": "The usual rate of 16% is too low for now, because chip stocks are swinging far more than normal. In similar jumpy periods a fall this large came 25% of the time; the China story itself adds little, since chip stocks were higher after 4 of 6 past Chinese moves.",
+   "why": "This needs a fall of 3.2%. Chip stocks have swung more lately: using only prices since 2025, the usual rate is 22.5%, not 16.4%. China may also answer the chip law after January 1, although chip stocks were higher five sessions after 4 of 6 past Chinese moves.",
+   "wrong_if": "China holds back, or buyers return to chip stocks in the new year.",
+   "p": 0.25,
+   "made_at": "2026-12-29T14:28:48-08:00",
+   "report_id": "2026-12-29-close",
+   "k_used": 1.0,
    "status": "open"
   }
  ]
