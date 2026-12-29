@@ -4,6 +4,7 @@
   mm.py import SYMBOL FILE         load a saved Twelve Data daily series (text, ';' separated)
   mm.py reaction DATE SYM [SYM..]  what prices did on and after a past event
   mm.py baserate SYM --days N (--above L | --below L | --between L H) [--ref P] [--since YYYY-MM-DD]
+  mm.py posttime ID [ID..]         exact time of an X post, worked out from its id
   mm.py due                        predictions ready to score, and the prices needed
   mm.py validate REPORT.json       check a report before publishing
   mm.py publish REPORT.json        lock its predictions in the ledger and rebuild the site data
@@ -136,6 +137,8 @@ def rebuild_index():
 def cmd_publish(a):
     r = json.load(open(a.report, encoding='utf-8')); e = problems(r)
     if e: sys.exit('Not published:\n' + '\n'.join(e))
+    for i in r['items']:
+        for q in i['posts']: q['posted'] = posttime(q['url'].rsplit('/', 1)[1])
     cal, led = load(CAL, {'default': 1.0, 'by_category': {}}), load(LEDGER, {'predictions': []})
     have = {p['id'] for p in led['predictions']}
     for p in r.get('predictions', []):
@@ -148,6 +151,10 @@ def cmd_publish(a):
     save(LEDGER, led); save(P('docs/data/reports', r['id'] + '.json'), r); rebuild_index(); scorecard(led)
     print('Published', r['id'], '-', len(r['items']), 'items,', len(r['predictions']), 'predictions')
 
+def posttime(i):
+    return dt.datetime.fromtimestamp(((int(i) >> 22) + 1288834974657) / 1000, dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+def cmd_posttime(a):
+    for i in a.ids: print(i, posttime(i))
 def cmd_due(a):
     d = [p for p in load(LEDGER, {'predictions': []})['predictions'] if p['status'] == 'open' and p['due'] <= last_complete(p['symbol'])]
     print(json.dumps({'due': [(p['id'], p['symbol'], p['due']) for p in d], 'prices_needed': sorted({p['symbol'] for p in d})}, indent=1))
@@ -203,6 +210,7 @@ def main():
     g = x.add_mutually_exclusive_group(required=True); g.add_argument('--above', type=float); g.add_argument('--below', type=float); g.add_argument('--between', type=float, nargs=2)
     x.add_argument('--ref', type=float); x.add_argument('--since', default='2016-01-01')
     for n in ('validate', 'publish'): s.add_parser(n).add_argument('report')
+    s.add_parser('posttime').add_argument('ids', nargs='+')
     for n in ('due', 'score', 'learn'): s.add_parser(n)
     a = ap.parse_args(); globals()['cmd_' + a.c](a)
 if __name__ == '__main__': main()

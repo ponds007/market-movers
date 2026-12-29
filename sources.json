@@ -1,4 +1,249 @@
 {
- "note": "status: core = every session, rotate = when relevant or in turn, trial = being tested. Counts are kept by the coach.",
- "accounts": []
+ "note": "core = every session. rotate = 2 to 4 per session, by topic or in turn. trial = being tested. Counts are kept by the coach. Tested 2026-12-28 signed out.",
+ "accounts": [
+  {
+   "handle": "Reuters",
+   "beat": "headlines",
+   "status": "core",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "FirstSquawk",
+   "beat": "headlines",
+   "status": "core",
+   "note": "Evening wrap is a good overview",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "DeItaone",
+   "beat": "headlines",
+   "status": "core",
+   "note": "Fast, relays others",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "financialjuice",
+   "beat": "headlines",
+   "status": "core",
+   "note": "Market wrap and filings",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "wallstengine",
+   "beat": "stocks",
+   "status": "core",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "SawyerMerritt",
+   "beat": "TSLA",
+   "status": "core",
+   "note": "Openly a TSLA holder: facts only, not opinions",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "CNBC",
+   "beat": "stocks",
+   "status": "core",
+   "note": "Daily movers table after the close",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "NickTimiraos",
+   "beat": "fed",
+   "status": "core",
+   "note": "Fed reporter, WSJ",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "LiveSquawk",
+   "beat": "headlines",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "StockMKTNewz",
+   "beat": "stocks",
+   "status": "rotate",
+   "note": "Sometimes needs a reload",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "business",
+   "beat": "headlines",
+   "status": "rotate",
+   "note": "Mostly older posts",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "WhiteHouse",
+   "beat": "policy",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "federalreserve",
+   "beat": "fed",
+   "status": "rotate",
+   "note": "On Fed days",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "KobeissiLetter",
+   "beat": "macro",
+   "status": "rotate",
+   "note": "Some paid posts: check every number",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "unusual_whales",
+   "beat": "stocks",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "sentdefender",
+   "beat": "geopolitics",
+   "status": "rotate",
+   "note": "Relays: confirm elsewhere",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "WatcherGuru",
+   "beat": "crypto",
+   "status": "rotate",
+   "note": "Short headlines, no links",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "muddywatersre",
+   "beat": "short sellers",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "CulperResearch",
+   "beat": "short sellers",
+   "status": "rotate",
+   "note": "Short NVDA, so not neutral",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "FuzzyPandaShort",
+   "beat": "short sellers",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "sprucepointcap",
+   "beat": "short sellers",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "michaeljburry",
+   "beat": "investors",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "BillAckman",
+   "beat": "investors",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "DanielSLoeb1",
+   "beat": "investors",
+   "status": "rotate",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "CathieDWood",
+   "beat": "investors",
+   "status": "rotate",
+   "note": "Holds TSLA, so not neutral",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "lookonchain",
+   "beat": "crypto",
+   "status": "trial",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "EricBalchunas",
+   "beat": "crypto",
+   "status": "trial",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "Tesla",
+   "beat": "TSLA",
+   "status": "trial",
+   "note": "Delivery numbers",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "nvidia",
+   "beat": "NVDA",
+   "status": "trial",
+   "note": "",
+   "useful": 0,
+   "false_or_stale": 0
+  }
+ ],
+ "dropped": {
+  "realDonaldTrump": "Signed-out page shows posts from Dec 20",
+  "USTreasury": "Posts from Dec 25",
+  "CitronResearch": "Quiet since June",
+  "WhaleWisdom": "Quiet since April",
+  "Carl_C_Icahn": "Quiet since 2025",
+  "HindenburgRes": "Quiet since January 2025",
+  "GrizzlyReports": "Account not found",
+  "TheBlock__": "Account not found",
+  "zerohedge": "No market news seen",
+  "spectatorindex": "Gives no sources"
+ }
 }
