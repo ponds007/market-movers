@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-29-preopen",
+   "date": "2026-12-29",
+   "session": "preopen",
+   "published_at": "2026-12-29T05:52:22-08:00",
+   "headline": "Bonds fall around the world and the US 10-year yield is back near 5.1%, with a $44 billion note sale today",
+   "items": 2,
+   "high": 1
+  },
+  {
    "id": "2026-12-28-extra",
    "date": "2026-12-28",
    "session": "extra",

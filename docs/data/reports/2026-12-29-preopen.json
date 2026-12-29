@@ -1,0 +1,403 @@
+{
+ "id": "2026-12-29-preopen",
+ "date": "2026-12-29",
+ "session": "preopen",
+ "published_at": "2026-12-29T05:52:22-08:00",
+ "headline": "Bonds fall around the world and the US 10-year yield is back near 5.1%, with a $44 billion note sale today",
+ "summary": "The new story this morning is in bonds, not stocks. The US 10-year yield rose to about 5.1%, the highest in more than three weeks, and yields in Britain, Germany and Japan rose too. The Treasury sells $44 billion of 7-year notes at 10:00 AM Pacific, after two slightly weak sales on Monday. Stock index funds were down only 0.1% to 0.2% before the open.",
+ "market": [
+  {
+   "symbol": "SPY",
+   "label": "S&P 500 fund (SPY)",
+   "price": 738.58,
+   "change_pct": -0.22,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "QQQ",
+   "label": "Nasdaq 100 fund (QQQ)",
+   "price": 678.67,
+   "change_pct": -0.32,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "SMH",
+   "label": "Chip fund (SMH)",
+   "price": 451.88,
+   "change_pct": 0.72,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "USO",
+   "label": "Oil fund (USO)",
+   "price": 135.5,
+   "change_pct": -0.38,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "GLD",
+   "label": "Gold fund (GLD)",
+   "price": 329.02,
+   "change_pct": -1.03,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "TLT",
+   "label": "Long bonds (TLT)",
+   "price": 79.67,
+   "change_pct": 0.0,
+   "asof": "2026-12-28T16:00:00-05:00"
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "TSLA",
+   "label": "Tesla",
+   "price": 385.83,
+   "change_pct": -1.95,
+   "asof": "2026-12-28T16:00:00-05:00",
+   "note": "About $384.93 before the open, down 0.2%. We found no sign that Tesla has published its own collected delivery forecast yet. The delivery report is still expected around Saturday."
+  },
+  {
+   "symbol": "NVDA",
+   "label": "Nvidia",
+   "price": 141.85,
+   "change_pct": 0.01,
+   "asof": "2026-12-28T16:00:00-05:00",
+   "note": "About $141.85 before the open, flat. Its former customer Megaspeed was charged in Singapore on Monday. The bill banning top AI chip sales to China is due to become law around January 1, and we found no new step from China."
+  },
+  {
+   "symbol": "ETH/USD",
+   "label": "Ethereum",
+   "price": 1547.6,
+   "change_pct": -1.72,
+   "asof": "2026-12-29T08:51:00-05:00",
+   "note": "Down 1.7% since midnight UTC, with bitcoin down 1.5%. We found no single cause. Our open prediction needs a close above $1,500 on January 4."
+  }
+ ],
+ "items": [
+  {
+   "id": "n1",
+   "title": "Bonds fall around the world and the US 10-year yield nears 5.1%",
+   "category": "macro",
+   "impact": "high",
+   "tickers": [
+    "TLT",
+    "SPY",
+    "QQQ"
+   ],
+   "what": "The US 10-year yield rose to between 5.08% and 5.10% on December 29, the highest since early December. Reports point to expected Fed rate rises, oil prices and the amount of debt being sold. Yields in Britain, Germany and Japan rose as well. Monday's sales of 2-year and 5-year notes drew slightly weak demand, and $44 billion of 7-year notes are sold today at 10:00 AM Pacific.",
+   "why_it_matters": "Higher yields make loans dearer and weigh on expensive stocks, and a weak sale today could push them up further.",
+   "posts": [
+    {
+     "handle": "business",
+     "url": "https://x.com/business/status/2134749697986187357",
+     "posted": "2026-12-20T20:36:04Z",
+     "says": "Background from December 20: asks whether 10-year yields will stay around 5% until January's inflation and jobs data"
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "Reuters, via WTVB",
+     "url": "https://wtvbam.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+    },
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/"
+    },
+    {
+     "name": "FinancialMarkets.com",
+     "url": "https://www.financialmarkets.com/article/the-10-year-treasury-yield-neared-51-ahead-of-the-feds-minutes-german-french-and"
+    },
+    {
+     "name": "ZeroHedge (auction details)",
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
+    }
+   ],
+   "reaction": "At 5:42 AM Pacific the long bond fund TLT was at $79.28, down 0.5% from Monday's close. Around 5:50 AM QQQ was down 0.2%, and SPY was last down 0.1%.",
+   "history": {
+    "summary": "After 5 days this autumn when a jump in yields made news, TLT's median move was -0.5% on the first day, and it fell that day in 4 of 5. Five sessions later it was up in 3 of 5. The stock fund SPY's median was +0.2% on the first day and +1.1% five sessions later.",
+    "cases": [
+     {
+      "date": "2026-09-14",
+      "event": "10-year yield breaks above 5% for the first time since 2023",
+      "symbol": "TLT",
+      "d0": 0.07,
+      "d1": -0.2,
+      "d5": 1.15,
+      "d20": -3.49
+     },
+     {
+      "date": "2026-09-14",
+      "event": "10-year yield breaks above 5% for the first time since 2023",
+      "symbol": "SPY",
+      "d0": -0.45,
+      "d1": -0.9,
+      "d5": 1.21,
+      "d20": 1.81
+     },
+     {
+      "date": "2026-09-23",
+      "event": "10-year yield jumps to 5.12% after a weak 5-year note sale",
+      "symbol": "TLT",
+      "d0": -1.58,
+      "d1": -2.85,
+      "d5": -4.86,
+      "d20": -1.85
+     },
+     {
+      "date": "2026-09-23",
+      "event": "10-year yield jumps to 5.12% after a weak 5-year note sale",
+      "symbol": "SPY",
+      "d0": -0.72,
+      "d1": -0.8,
+      "d5": -1.39,
+      "d20": -0.04
+     },
+     {
+      "date": "2026-10-01",
+      "event": "10-year yield hits its highest since 2002 in a global sell-off",
+      "symbol": "TLT",
+      "d0": -0.09,
+      "d1": -0.39,
+      "d5": 0.12,
+      "d20": 4.77
+     },
+     {
+      "date": "2026-10-01",
+      "event": "10-year yield hits its highest since 2002 in a global sell-off",
+      "symbol": "SPY",
+      "d0": 0.18,
+      "d1": 0.92,
+      "d5": 1.48,
+      "d20": 0.88
+     },
+     {
+      "date": "2026-10-05",
+      "event": "10-year yield reaches 5.34%",
+      "symbol": "TLT",
+      "d0": -0.48,
+      "d1": -0.26,
+      "d5": 0.74,
+      "d20": 5.49
+     },
+     {
+      "date": "2026-10-05",
+      "event": "10-year yield reaches 5.34%",
+      "symbol": "SPY",
+      "d0": 0.67,
+      "d1": 1.23,
+      "d5": 1.1,
+      "d20": -2.28
+     },
+     {
+      "date": "2026-12-01",
+      "event": "10-year yield jumps back above 5%",
+      "symbol": "TLT",
+      "d0": -2.0,
+      "d1": -2.1,
+      "d5": -1.39,
+      "d20": null
+     },
+     {
+      "date": "2026-12-01",
+      "event": "10-year yield jumps back above 5%",
+      "symbol": "SPY",
+      "d0": 0.84,
+      "d1": 0.81,
+      "d5": -1.17,
+      "d20": null
+     }
+    ],
+    "limits": "We picked days when a big yield move made news on X, so they are larger shocks than this morning. Four of the five fall within about three weeks. TLT usually pays its monthly dividend on the first trading day of a month, so part of the falls on October 1 and December 1 is probably that payment."
+   },
+   "challenge": {
+    "news": "The yield level and the time of the sale hold up. That Monday's sales were slightly weak comes mainly from one outlet, and no single cause is proven.",
+    "strongest_counter": "A rise of 5 to 8 hundredths of a point in thin holiday trading is modest, and yields were higher in October. Stocks have barely moved, so the effect depends on today's sale.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n2",
+   "title": "Singapore charges Megaspeed, a former Nvidia customer",
+   "category": "company",
+   "impact": "medium",
+   "tickers": [
+    "NVDA"
+   ],
+   "what": "Singapore charged the cloud company Megaspeed with two offences on December 28 over 576 servers with Nvidia chips, worth about $162 million. Prosecutors allege they were obtained through crime and passed on in early 2024. Police say five people and seven companies are charged in the case, which is back in court on February 22. The reports we read do not say Nvidia is charged, and Megaspeed's lawyer declined to comment.",
+   "why_it_matters": "It keeps attention on how Nvidia chips may have reached China, days before a stricter US export bill is due to become law.",
+   "posts": [
+    {
+     "handle": "CNN",
+     "url": "https://x.com/CNN/status/2137435631428976721",
+     "posted": "2026-12-28T06:29:00Z",
+     "says": "Reports the charges and that US authorities suspect the company of diverting chips to China"
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    }
+   ],
+   "reaction": "Nvidia opened 2.2% lower on December 28 but closed flat at $141.85. It was at about $141.85 before the open on December 29.",
+   "history": {
+    "summary": "On 4 earlier news days about Megaspeed in December and on the day of the charges, Nvidia's first-day move was small: between -0.8% and +2.7%, with a median near zero. It was 9% to 17% lower five sessions after the 3 early December dates, but those days overlap, and other bad Nvidia news and a falling market came at the same time.",
+    "cases": [
+     {
+      "date": "2026-12-01",
+      "event": "Reuters report on Megaspeed contract approvals at Nvidia",
+      "symbol": "NVDA",
+      "d0": 2.7,
+      "d1": -0.54,
+      "d5": -14.87,
+      "d20": null
+     },
+     {
+      "date": "2026-12-03",
+      "event": "Nvidia chief executive testifies to the Senate about Megaspeed",
+      "symbol": "NVDA",
+      "d0": -0.76,
+      "d1": -8.51,
+      "d5": -17.24,
+      "d20": null
+     },
+     {
+      "date": "2026-12-08",
+      "event": "US charges over Nvidia servers sent to China, said to be on behalf of Megaspeed",
+      "symbol": "NVDA",
+      "d0": -0.77,
+      "d1": 1.49,
+      "d5": -8.9,
+      "d20": null
+     },
+     {
+      "date": "2026-12-24",
+      "event": "Reports that Singapore will charge Megaspeed",
+      "symbol": "NVDA",
+      "d0": 0.72,
+      "d1": 0.74,
+      "d5": null,
+      "d20": null
+     },
+     {
+      "date": "2026-12-28",
+      "event": "Singapore files the charges",
+      "symbol": "NVDA",
+      "d0": 0.01,
+      "d1": null,
+      "d5": null,
+      "d20": null
+     }
+    ],
+    "limits": "Several of these days had other Nvidia news, and the whole market fell in mid-December. The later moves cannot be pinned on Megaspeed."
+   },
+   "challenge": {
+    "news": "The charges are confirmed, but they are allegations, not findings. We found no comment from Nvidia.",
+    "strongest_counter": "News of the coming charges was out on December 24 and Nvidia closed flat on the day they were filed, so this looks priced in. The alleged acts date from early 2024.",
+    "verdict": "weakened"
+   }
+  }
+ ],
+ "predictions": [
+  {
+   "id": "2026-12-29-preopen-p1",
+   "item_id": "n1",
+   "symbol": "TLT",
+   "category": "macro",
+   "claim": "The long Treasury bond fund TLT closes below $79.50 today, December 29",
+   "rule": {
+    "type": "close_below",
+    "level": 79.5
+   },
+   "due": "2026-12-29",
+   "days": 1,
+   "ref_price": 79.28,
+   "base_rate": 0.639,
+   "p_initial": 0.57,
+   "p_raw": 0.62,
+   "skeptic": "Raised from 57% to 62%, because TLT slipped from $79.41 to $79.28 after the first draft and that alone lifts the base rate from 55% to 64%. It stays just under the base rate, because the level is only 0.3% away and one good note sale could close the gap.",
+   "why": "This is measured from the price before the open, $79.28, so the news is already in it. On days since 2016 when TLT opened 0.35% to 0.65% lower, it ended below a level like this about 72% of the time. Monday's two note sales were slightly weak, and one more comes today.",
+   "wrong_if": "The 7-year sale draws strong demand, or buyers return once the last big sale of the year is done.",
+   "p": 0.62,
+   "made_at": "2026-12-29T05:52:22-08:00",
+   "report_id": "2026-12-29-preopen",
+   "k_used": 1.0,
+   "status": "open"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-29",
+   "time": "6:00 AM Pacific",
+   "event": "US home prices for October",
+   "why": "Rarely moves markets"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "10:00 AM Pacific",
+   "event": "US Treasury sells $44 billion of 7-year notes",
+   "why": "Weak demand would push yields up further"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "event": "UN Security Council expected to discuss the US strike on Cuba",
+   "why": "Watch for any sign of a second strike"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "6:45 AM Pacific",
+   "event": "Chicago business survey for December",
+   "why": "A strong number would support higher rates"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:00 AM Pacific",
+   "event": "Minutes of the December Fed meeting",
+   "why": "Shows how firm officials are on another rate rise in January"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "5:30 AM Pacific",
+   "event": "Weekly jobless claims",
+   "why": "Few claims would support another rate rise"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "event": "US markets closed. The AI chip export bill is due to become law",
+   "why": "One report says January 2, and some parts start later. Watch for China's answer"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "event": "Tesla fourth-quarter deliveries (expected)",
+   "why": "Analysts expect about 479,600"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "event": "First trading day of 2027",
+   "why": "First reaction to Tesla's number and to any weekend news"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "11:00 AM Pacific",
+   "event": "Fed decision",
+   "why": "Markets saw about an 85% chance of a rise as of December 27"
+  }
+ ],
+ "coverage": {
+  "accounts_checked": [],
+  "accounts_failed": [],
+  "notes": "The cloud browser was missing in this run, so no X account was opened, including the ten we read every time. X does not allow our other reading tool, so posts were found through web search only. We found no post from this morning on the bond move, so the linked one is background. Some news sites could not be opened. The skeptic's corrections were made before publishing."
+ }
+}

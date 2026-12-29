@@ -124,6 +124,31 @@
    "report_id": "2026-12-28-close",
    "k_used": 1.0,
    "status": "open"
+  },
+  {
+   "id": "2026-12-29-preopen-p1",
+   "item_id": "n1",
+   "symbol": "TLT",
+   "category": "macro",
+   "claim": "The long Treasury bond fund TLT closes below $79.50 today, December 29",
+   "rule": {
+    "type": "close_below",
+    "level": 79.5
+   },
+   "due": "2026-12-29",
+   "days": 1,
+   "ref_price": 79.28,
+   "base_rate": 0.639,
+   "p_initial": 0.57,
+   "p_raw": 0.62,
+   "skeptic": "Raised from 57% to 62%, because TLT slipped from $79.41 to $79.28 after the first draft and that alone lifts the base rate from 55% to 64%. It stays just under the base rate, because the level is only 0.3% away and one good note sale could close the gap.",
+   "why": "This is measured from the price before the open, $79.28, so the news is already in it. On days since 2016 when TLT opened 0.35% to 0.65% lower, it ended below a level like this about 72% of the time. Monday's two note sales were slightly weak, and one more comes today.",
+   "wrong_if": "The 7-year sale draws strong demand, or buyers return once the last big sale of the year is done.",
+   "p": 0.62,
+   "made_at": "2026-12-29T05:52:22-08:00",
+   "report_id": "2026-12-29-preopen",
+   "k_used": 1.0,
+   "status": "open"
   }
  ]
 }
