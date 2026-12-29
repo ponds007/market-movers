@@ -1,0 +1,493 @@
+{
+ "id": "2026-12-28-extra",
+ "date": "2026-12-28",
+ "session": "extra",
+ "published_at": "2026-12-28T23:27:18-08:00",
+ "headline": "A calm night: Iran claims more tankers hit mines, and Trump says the US is not finished with Cuba",
+ "summary": "Little has changed since the evening report. Asian stocks rose, S&P 500 futures were flat and oil was up about 1% on December 29 in Asia. Iran says mines hit three tankers near the Strait of Hormuz, which nobody has confirmed, and it refuses talks unless sanctions and the US blockade end. We make no new predictions, because nothing new gives us an edge over the five already open.",
+ "market": [
+  {
+   "symbol": "SPY",
+   "label": "S&P 500 fund (SPY)",
+   "price": 738.58,
+   "change_pct": -0.22,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "QQQ",
+   "label": "Nasdaq 100 fund (QQQ)",
+   "price": 678.67,
+   "change_pct": -0.32,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "SMH",
+   "label": "Chip fund (SMH)",
+   "price": 451.88,
+   "change_pct": 0.72,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "USO",
+   "label": "Oil fund (USO)",
+   "price": 135.5,
+   "change_pct": -0.38,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "GLD",
+   "label": "Gold fund (GLD)",
+   "price": 329.02,
+   "change_pct": -1.03,
+   "asof": "2026-12-28T16:00:00-05:00"
+  },
+  {
+   "symbol": "TLT",
+   "label": "Long bonds (TLT)",
+   "price": 79.67,
+   "change_pct": 0.0,
+   "asof": "2026-12-28T16:00:00-05:00"
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "TSLA",
+   "label": "Tesla",
+   "price": 385.83,
+   "change_pct": -1.95,
+   "asof": "2026-12-28T16:00:00-05:00",
+   "note": "Forecasts for deliveries differ a lot: averages in the press run from about 477,000 to 495,000. The report is expected around Saturday, so trading reacts on Monday, January 4."
+  },
+  {
+   "symbol": "NVDA",
+   "label": "Nvidia",
+   "price": 141.85,
+   "change_pct": 0.01,
+   "asof": "2026-12-28T16:00:00-05:00",
+   "note": "No new Nvidia news found since the last report. The China chip ban still starts January 1. China has threatened to respond, but we found no concrete step yet."
+  },
+  {
+   "symbol": "ETH/USD",
+   "label": "Ethereum",
+   "price": 1570.86,
+   "change_pct": -0.24,
+   "asof": "2026-12-29T02:26:00-05:00",
+   "note": "Little changed overnight. We found no fresh news on the stolen Coinbase money."
+  }
+ ],
+ "items": [
+  {
+   "id": "n1",
+   "title": "Iran claims mines hit three tankers, and sets terms for talks",
+   "category": "geopolitics",
+   "impact": "medium",
+   "tickers": [
+    "USO"
+   ],
+   "what": "Iran's Revolutionary Guards said on December 28 that three tankers hit mines and burned in the Strait of Hormuz. That is unconfirmed: the UK maritime agency reported two tankers struck by projectiles, and a joint naval information center had already called earlier mine claims unconfirmed. Iran also says it will not negotiate unless sanctions are lifted and the US blockade ends, while Trump says the US has total control of the strait.",
+   "why_it_matters": "Talks look far off, and US emergency oil stocks are at their lowest since records began in 1982, about 255.7 million barrels, so there is less to soften a real cut in supply.",
+   "posts": [
+    {
+     "handle": "sentdefender",
+     "url": "https://x.com/sentdefender/status/2137693993639219610",
+     "posted": "2026-12-28T23:35:39Z",
+     "says": "Relays US Central Command: an Iranian unmanned boat trying to lay mines was destroyed."
+    },
+    {
+     "handle": "rtaenglish1",
+     "url": "https://x.com/rtaenglish1/status/2137623075076411821",
+     "posted": "2026-12-28T18:53:50Z",
+     "says": "Iran will not negotiate unless sanctions are lifted and the US blockade ends."
+    }
+   ],
+   "verification": "reported",
+   "confirmed_by": [
+    {
+     "name": "Iran International on the mine claim",
+     "url": "https://www.iranintl.com/en/202612299619"
+    },
+    {
+     "name": "Iran International live blog: the claims are unconfirmed",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+     "name": "Al Jazeera on Trump and the strait",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+    },
+    {
+     "name": "Reuters via Yahoo Finance on oil, talks and US stocks of oil",
+     "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html"
+    }
+   ],
+   "reaction": "US crude was up about 1.3% near $81 around 8:20 PM Pacific on December 28. The oil fund USO last closed at $135.50, down 0.4%, and has not traded since.",
+   "history": {
+    "summary": "Iran has made this kind of claim many times. After 12 of them since September, the oil fund USO's median move was +0.5% on the first day and -1.7% after five more sessions (11 cases). It rose on the first day in 7 of 12. That fits a market that no longer reacts much to the claim alone.",
+    "cases": [
+     {
+      "date": "2026-09-02",
+      "event": "Iran claimed two tankers hit mines",
+      "symbol": "USO",
+      "d0": 0.11,
+      "d1": 0.77,
+      "d5": 12.33,
+      "d20": 6.4
+     },
+     {
+      "date": "2026-10-19",
+      "event": "Iran claimed two tankers hit mines (Sunday, Oct 18)",
+      "symbol": "USO",
+      "d0": -0.59,
+      "d1": -0.71,
+      "d5": 2.76,
+      "d20": -13.43
+     },
+     {
+      "date": "2026-10-29",
+      "event": "Iran claimed three tankers hit mines",
+      "symbol": "USO",
+      "d0": 0.97,
+      "d1": 1.36,
+      "d5": -11.02,
+      "d20": -17.29
+     },
+     {
+      "date": "2026-11-03",
+      "event": "Iran claimed three tankers hit mines",
+      "symbol": "USO",
+      "d0": 0.83,
+      "d1": -7.31,
+      "d5": -9.83,
+      "d20": -7.27
+     },
+     {
+      "date": "2026-11-24",
+      "event": "Iran claimed three tankers hit mines",
+      "symbol": "USO",
+      "d0": 1.55,
+      "d1": 4.9,
+      "d5": 9.07,
+      "d20": 3.08
+     },
+     {
+      "date": "2026-11-30",
+      "event": "Iran claimed three tankers hit mines (Sunday, Nov 29)",
+      "symbol": "USO",
+      "d0": -0.22,
+      "d1": 4.2,
+      "d5": -1.67,
+      "d20": null
+     },
+     {
+      "date": "2026-12-01",
+      "event": "Iran claimed three tankers hit mines",
+      "symbol": "USO",
+      "d0": 4.42,
+      "d1": 5.81,
+      "d5": -0.22,
+      "d20": null
+     },
+     {
+      "date": "2026-12-02",
+      "event": "Iran claimed tankers were burning after hitting mines",
+      "symbol": "USO",
+      "d0": 1.33,
+      "d1": -2.35,
+      "d5": -4.41,
+      "d20": null
+     },
+     {
+      "date": "2026-12-03",
+      "event": "Iran claimed one tanker hit a mine",
+      "symbol": "USO",
+      "d0": -3.63,
+      "d1": -4.73,
+      "d5": -6.28,
+      "d20": null
+     },
+     {
+      "date": "2026-12-07",
+      "event": "Iran claimed three more tankers hit mines, after a weekend of similar claims",
+      "symbol": "USO",
+      "d0": -2.24,
+      "d1": -1.02,
+      "d5": -6.5,
+      "d20": null
+     },
+     {
+      "date": "2026-12-11",
+      "event": "Iran claimed two tankers hit mines",
+      "symbol": "USO",
+      "d0": -5.47,
+      "d1": -4.96,
+      "d5": 0.21,
+      "d20": null
+     },
+     {
+      "date": "2026-12-22",
+      "event": "Iran claimed two tankers hit mines (reported late on Dec 21, after the close)",
+      "symbol": "USO",
+      "d0": 3.37,
+      "d1": -0.34,
+      "d5": null,
+      "d20": null
+     }
+    ],
+    "limits": "These are the claims we could date, not a full list. Several came a day or two apart, so their results overlap and count the same moves more than once. Other war news moved oil much more in the same weeks: five sessions later the range was -11.0% to +12.3%."
+   },
+   "challenge": {
+    "news": "Only Iran's Revolutionary Guards say mines hit three tankers. The UK agency reported two ships hit by projectiles, and an AFP analysis published December 19 found no evidence of any mine strike.",
+    "strongest_counter": "The claim may be propaganda with no effect on supply. Our list of past claims is incomplete, and other war news drove most of those oil moves.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n2",
+   "title": "Trump says the US is not finished with Cuba, and Cuba cuts ties",
+   "category": "geopolitics",
+   "impact": "medium",
+   "tickers": [
+    "SPY"
+   ],
+   "what": "Our evening report left out two points from December 28. Cuba broke off diplomatic relations with the US after the strike on Havana. Trump then told reporters the US is not finished. Reuters says that points to more attacks if Cuba's leaders do not accept US demands. We found no report of a second strike.",
+   "why_it_matters": "Markets treated this as a single strike, so a second round would be the surprise.",
+   "posts": [
+    {
+     "handle": "CubaMINREX",
+     "url": "https://x.com/CubaMINREX/status/2137549485400088615",
+     "posted": "2026-12-28T14:01:25Z",
+     "says": "Cuba's foreign minister declares diplomatic relations with the US broken."
+    },
+    {
+     "handle": "CBSNews",
+     "url": "https://x.com/CBSNews/status/2137581811098100153",
+     "posted": "2026-12-28T16:09:52Z",
+     "says": "Trump praises the strike; Rubio is asked why the US did not go further."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "Axios on Cuba cutting ties",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "name": "Reuters via The Korea Times on Trump",
+     "url": "https://www.koreatimes.co.kr/world/20261229/trump-says-us-is-not-finished-in-cuba"
+    }
+   ],
+   "reaction": "SPY closed down 0.2% on December 28, after both statements. S&P 500 futures were flat and Japan's Nikkei was up 0.8% around 8:20 PM Pacific.",
+   "history": {
+    "summary": "The last report checked 6 sudden US strikes: SPY's median move was +0.4% on the first day and +0.4% after five more sessions. The one that grew into a long war, Iran in 2026, was down 7.9% after 20 sessions.",
+    "cases": [
+     {
+      "date": "2017-04-07",
+      "event": "US missile strike on a Syrian air base (overnight)",
+      "symbol": "SPY",
+      "d0": -0.1,
+      "d1": -0.04,
+      "d5": -0.37,
+      "d20": 1.79
+     },
+     {
+      "date": "2018-04-16",
+      "event": "US, UK and French strikes on Syria (Friday night, Apr 13)",
+      "symbol": "SPY",
+      "d0": 0.82,
+      "d1": 1.9,
+      "d5": 0.54,
+      "d20": 2.95
+     },
+     {
+      "date": "2020-01-03",
+      "event": "US strike killed Iranian general Soleimani (overnight)",
+      "symbol": "SPY",
+      "d0": -0.76,
+      "d1": -0.38,
+      "d5": 0.26,
+      "d20": -0.23
+     },
+     {
+      "date": "2025-06-23",
+      "event": "US bombed Iranian nuclear sites (weekend)",
+      "symbol": "SPY",
+      "d0": 0.99,
+      "d1": 2.1,
+      "d5": 3.97,
+      "d20": 5.82
+     },
+     {
+      "date": "2026-01-05",
+      "event": "US forces struck Venezuela and captured Maduro (Saturday, Jan 3)",
+      "symbol": "SPY",
+      "d0": 0.67,
+      "d1": 1.26,
+      "d5": 1.76,
+      "d20": 0.93
+     },
+     {
+      "date": "2026-03-02",
+      "event": "US strikes on Iran began (Saturday, Feb 28); this one was not limited and grew into a war",
+      "symbol": "SPY",
+      "d0": 0.06,
+      "d1": -0.83,
+      "d5": -1.13,
+      "d20": -7.87
+     }
+    ],
+    "limits": "Six cases are few, and other news drove much of the later moves."
+   },
+   "challenge": {
+    "news": "Trump tied further attacks to Cuba's leaders not meeting US demands. We found no report of a second strike.",
+    "strongest_counter": "Both statements were public hours before the close, and SPY still fell only 0.2%. The break in ties may be mostly symbolic for markets.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n3",
+   "title": "What analysts expect from Tesla depends on who you ask",
+   "category": "company",
+   "impact": "medium",
+   "tickers": [
+    "TSLA"
+   ],
+   "what": "The last report gave 479,600 as what analysts expect, and noted that banks were higher. Other averages quoted in the press run from about 477,000 to 495,000, and seven of eight bank forecasts collected by EVXL are above the 483,901 needed for a record year. Tesla usually posts its own average days before the report, and had not done so by the morning of December 28.",
+   "why_it_matters": "If investors already expect 490,000 or more, a number that beats 479,600 could still disappoint.",
+   "posts": [
+    {
+     "handle": "SawyerMerritt",
+     "url": "https://x.com/SawyerMerritt/status/2137575080540455159",
+     "posted": "2026-12-28T15:43:08Z",
+     "says": "Says Tesla reports on Saturday and needs 483,901 for a record year. He holds the stock."
+    },
+    {
+     "handle": "ElectrekCo",
+     "url": "https://x.com/ElectrekCo/status/2133338989302042952",
+     "posted": "2026-12-16T23:10:25Z",
+     "says": "Older background: Tesla paused driverless rides in Round Rock, Texas, after a crash."
+    }
+   ],
+   "verification": "reported",
+   "confirmed_by": [
+    {
+     "name": "EVXL: eight bank forecasts",
+     "url": "https://evxl.co/2026/12/28/tesla-483901-q4-deliveries-record-year-bank-forecasts/"
+    },
+    {
+     "name": "TipRanks: forecasts by bank",
+     "url": "https://www.tipranks.com/news/tesla-could-set-a-new-annual-delivery-record-analysts-say"
+    },
+    {
+     "name": "Investing.com on why Tesla fell",
+     "url": "https://au.investing.com/news/stock-market-news/why-is-tesla-stock-sliding-today-93CH-4854361"
+    }
+   ],
+   "reaction": "Tesla closed at $385.83 on December 28, down 2.0%. One article pointed to older news as well as the weak market: merger talks with SpaceX that ended on December 7, and the paused rides after a crash on December 15.",
+   "history": {
+    "summary": "The last report checked 5 fourth-quarter delivery reports: Tesla's median move was -2.6% on the first day, with swings from -12.2% to +13.5%. The direction mostly followed whether the number beat forecasts, so which forecast investors use matters.",
+    "cases": [
+     {
+      "date": "2022-01-03",
+      "event": "Q4 2021 deliveries, published Sunday Jan 2: well above forecasts",
+      "symbol": "TSLA",
+      "d0": 13.53,
+      "d1": 8.78,
+      "d5": 0.13,
+      "d20": -11.88
+     },
+     {
+      "date": "2023-01-03",
+      "event": "Q4 2022 deliveries, published over the holiday weekend on Jan 2: below forecasts",
+      "symbol": "TSLA",
+      "d0": -12.24,
+      "d1": -7.74,
+      "d5": -3.52,
+      "d20": 47.27
+     },
+     {
+      "date": "2024-01-02",
+      "event": "Q4 2023 deliveries: slightly above forecasts",
+      "symbol": "TSLA",
+      "d0": -0.02,
+      "d1": -4.04,
+      "d5": -5.44,
+      "d20": -24.63
+     },
+     {
+      "date": "2025-01-02",
+      "event": "Q4 2024 deliveries: below forecasts, first yearly fall",
+      "symbol": "TSLA",
+      "d0": -6.08,
+      "d1": 1.63,
+      "d5": -2.25,
+      "d20": -4.99
+     },
+     {
+      "date": "2026-01-02",
+      "event": "Q4 2025 deliveries: 418,227, below Tesla's own collected forecast of 422,850",
+      "symbol": "TSLA",
+      "d0": -2.59,
+      "d1": 0.43,
+      "d5": -1.05,
+      "d20": -6.21
+     }
+    ],
+    "limits": "Only 5 cases, and all fall in the first trading days of January, when other things move the stock."
+   },
+   "challenge": {
+    "news": "The averages come from press reports, not the banks' own notes, and they conflict. Bloomberg's average alone is quoted as both 480,000 and 489,000.",
+    "strongest_counter": "The last report already said the banks were above 479,600, so this refines old news. The reasons for Tesla's fall are one article's view, and the whole market was down.",
+    "verdict": "weakened"
+   }
+  }
+ ],
+ "predictions": [],
+ "calendar": [
+  {
+   "date": "2026-12-29",
+   "time": "10:00 AM Pacific",
+   "event": "US Treasury sells 7-year notes",
+   "why": "Weak demand would push yields up. We found no bigger US event listed for the day"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:00 AM Pacific",
+   "event": "Minutes of the December Fed meeting",
+   "why": "Shows how firm officials are on another rate rise in January"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "5:30 AM Pacific",
+   "event": "Weekly jobless claims",
+   "why": "Few claims would support another rate rise"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "event": "US markets closed. The AI chip export law takes effect",
+   "why": "Watch for China's answer over the long weekend"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "event": "Tesla fourth-quarter deliveries (expected)",
+   "why": "Analysts expect about 479,600"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "event": "First trading day of 2027",
+   "why": "First reaction to Tesla's number and to any weekend news"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "11:00 AM Pacific",
+   "event": "Fed decision",
+   "why": "Markets saw about an 85% chance of a rise as of December 27"
+  }
+ ],
+ "coverage": {
+  "accounts_checked": [],
+  "accounts_failed": [],
+  "notes": "Written late on December 28, about two hours after the evening report, outside the normal timetable, so it is filed as an extra report. The cloud browser was missing, so no X account was opened. Posts were found through web search, or come from the last report. The skeptic corrected six points before publishing. No new predictions: nothing new supports one."
+ }
+}
