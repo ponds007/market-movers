@@ -1,5 +1,5 @@
 {
- "note": "core = every session. rotate = 2 to 4 per session, by topic or in turn. trial = being tested. Counts are kept by the coach. Tested 2026-12-28 signed out.",
+ "note": "core = every session. rotate = 2 per session, by topic or in turn. trial = being tested. candidates = not tested yet. Counts are kept by the coach. First tested 2026-12-28.",
  "accounts": [
   {
    "handle": "Reuters",
@@ -50,18 +50,26 @@
    "false_or_stale": 0
   },
   {
-   "handle": "CNBC",
-   "beat": "stocks",
-   "status": "core",
-   "note": "Daily movers table after the close",
-   "useful": 0,
-   "false_or_stale": 0
-  },
-  {
    "handle": "NickTimiraos",
    "beat": "fed",
    "status": "core",
    "note": "Fed reporter, WSJ",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "TheBlockCo",
+   "beat": "crypto",
+   "status": "core",
+   "note": "Ethereum and crypto news, several posts a day",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "CNBC",
+   "beat": "stocks",
+   "status": "rotate",
+   "note": "Daily movers table: read it in the close session",
    "useful": 0,
    "false_or_stale": 0
   },
@@ -202,6 +210,110 @@
    "false_or_stale": 0
   },
   {
+   "handle": "amitisinvesting",
+   "beat": "headlines",
+   "status": "rotate",
+   "note": "Fast headlines on policy and tech. Holds PLTR. Relays: confirm elsewhere",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "DanielTNiles",
+   "beat": "investors",
+   "status": "rotate",
+   "note": "Weekly market review, usually on weekends: good for the week ahead",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "elerianm",
+   "beat": "macro",
+   "status": "rotate",
+   "note": "Daily notes on rates, currencies and the economy",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "howardlutnick",
+   "beat": "policy",
+   "status": "rotate",
+   "note": "Commerce Secretary, personal account: chips and trade",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "elonmusk",
+   "beat": "TSLA",
+   "status": "rotate",
+   "note": "Many posts, few about TSLA: look for company facts only",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "DivesTech",
+   "beat": "NVDA and TSLA",
+   "status": "rotate",
+   "note": "Analyst who is usually positive on tech: opinion, not news",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "kakashiii111",
+   "beat": "NVDA",
+   "status": "rotate",
+   "note": "Critic of Nvidia. Its claims about companies are allegations: use only with a named outside source",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "TruthGundlach",
+   "beat": "investors",
+   "status": "rotate",
+   "note": "Bond investor, posts rarely",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "pelositracker",
+   "beat": "politicians' trades",
+   "status": "rotate",
+   "note": "Sells a copy-trading app. Confirm trades in the official filings",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "fundstrat",
+   "beat": "crypto",
+   "status": "rotate",
+   "note": "Usually positive. Chairs Bitmine, which holds Ethereum, so not neutral",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "ryancohen",
+   "beat": "GME",
+   "status": "rotate",
+   "note": "Only on GameStop news",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "TheRoaringKitty",
+   "beat": "GME",
+   "status": "rotate",
+   "note": "Posts very rarely, but GME has moved on them. Check only if GME jumps",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
+   "handle": "SaraEisen",
+   "beat": "stocks",
+   "status": "rotate",
+   "note": "CNBC anchor, a few posts a week",
+   "useful": 0,
+   "false_or_stale": 0
+  },
+  {
    "handle": "lookonchain",
    "beat": "crypto",
    "status": "trial",
@@ -244,6 +356,34 @@
   "GrizzlyReports": "Account not found",
   "TheBlock__": "Account not found",
   "zerohedge": "No market news seen",
-  "spectatorindex": "Gives no sources"
- }
+  "spectatorindex": "Gives no sources",
+  "michaelsantoli": "Moved to Bluesky in 2024",
+  "davidfaber": "Quiet since February",
+  "POTUS": "Last visible post is from March 2025",
+  "RayDalio": "Life principles, no market news seen",
+  "VitalikButerin": "No market news seen. For upgrades use news sites",
+  "brian_armstrong": "Company promotion. For Coinbase news use news sites"
+ },
+ "candidates": [
+  "chamath",
+  "jimcramer",
+  "cvpayne",
+  "TheJudgeCNBC",
+  "MelissaLeeCNBC",
+  "novogratz",
+  "MartinShkreli",
+  "mikealfred",
+  "jvisserlabs",
+  "BittelJulien",
+  "RaoulGMI",
+  "MarkNewtonCMT",
+  "PeterSchiff",
+  "BullflowIO",
+  "mlmabc",
+  "AshCrypto",
+  "tokenterminal",
+  "BarrySilbert",
+  "Stephanie_Link",
+  "AAmoroso_1"
+ ]
 }
