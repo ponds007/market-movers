@@ -1,0 +1,405 @@
+{
+ "id": "2026-12-30-preopen",
+ "date": "2026-12-30",
+ "session": "preopen",
+ "published_at": "2026-12-30T05:47:14-08:00",
+ "headline": "Oil falls again before the open after a survey shows a big rise in US stocks of crude",
+ "summary": "The oil fund USO was down about 2% before the open, after an industry survey late Tuesday showed far more US crude in storage than expected. Stock funds were slightly higher, with the Nasdaq 100 fund up about 0.5%. The main event today is the Fed's account of its December meeting, at 11:00 AM Pacific. We found no new step by China and no report of a second US strike on Cuba.",
+ "market": [
+  {
+   "symbol": "SPY",
+   "label": "S&P 500 fund (SPY)",
+   "price": 736.27,
+   "change_pct": -0.31,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "QQQ",
+   "label": "Nasdaq 100 fund (QQQ)",
+   "price": 674.72,
+   "change_pct": -0.58,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "SMH",
+   "label": "Chip fund (SMH)",
+   "price": 444.03,
+   "change_pct": -1.74,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "USO",
+   "label": "Oil fund (USO)",
+   "price": 133.13,
+   "change_pct": -1.75,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "GLD",
+   "label": "Gold fund (GLD)",
+   "price": 324.24,
+   "change_pct": -1.45,
+   "asof": "2026-12-29T16:00:00-05:00"
+  },
+  {
+   "symbol": "TLT",
+   "label": "Long bonds (TLT)",
+   "price": 79.45,
+   "change_pct": -0.28,
+   "asof": "2026-12-29T16:00:00-05:00"
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "TSLA",
+   "label": "Tesla",
+   "price": 384.24,
+   "change_pct": -0.41,
+   "asof": "2026-12-29T16:00:00-05:00",
+   "note": "About $387.00 before the open (4:53 AM Pacific), up 0.7%. Price shown is the December 29 close. Deliveries are expected around Saturday, January 2. We could not check today whether Tesla has posted its own forecast: our copy of its investor page is from December 29."
+  },
+  {
+   "symbol": "NVDA",
+   "label": "Nvidia",
+   "price": 140.11,
+   "change_pct": -1.23,
+   "asof": "2026-12-29T16:00:00-05:00",
+   "note": "About $140.87 before the open (5:37 AM Pacific), up 0.5%. Price shown is the December 29 close. Our open prediction needs a close above $140 on January 5."
+  },
+  {
+   "symbol": "ETH/USD",
+   "label": "Ethereum",
+   "price": 1576.43,
+   "change_pct": 2.52,
+   "asof": "2026-12-30T05:42:00-08:00",
+   "note": "Up 2.5% since midnight UTC, which wins back Tuesday's 2.1% fall. We found no confirmed cause. Our open prediction needs a close above $1,500 on January 4."
+  }
+ ],
+ "items": [
+  {
+   "id": "n1",
+   "title": "Oil heads for a fifth daily fall after a surprise rise in US stocks",
+   "category": "macro",
+   "impact": "medium",
+   "tickers": [
+    "USO"
+   ],
+   "what": "US oil traded near $77 a barrel on December 30, down about 2%, and is close to its December 15 low of $76.08. An industry survey on Tuesday afternoon showed US crude stocks up 8.5 million barrels, reported as the largest weekly rise since early August. Oil is still moving through the Strait of Hormuz despite recent attacks on ships. President Trump is reportedly considering new military operations against Iran, which could push oil back up; no decision is reported. The official stock figures are due today.",
+   "why_it_matters": "Cheaper oil lowers fuel costs and eases inflation, which matters while the Fed is raising rates.",
+   "posts": [
+    {
+     "handle": "FirstSquawk",
+     "url": "https://x.com/FirstSquawk/status/2138028744464077155",
+     "posted": "2026-12-29T21:45:49Z",
+     "says": "The survey: crude stocks up 8.5 million barrels, against a forecast fall of 2.1 million."
+    }
+   ],
+   "verification": "reported",
+   "confirmed_by": [
+    {
+     "name": "Trading Economics: oil",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   ],
+   "reaction": "USO was about $130.37 at 5:29 AM Pacific, 2.1% below its December 29 close of $133.13. The survey came out after that close, so the order fits, but we could not see the overnight price path.",
+   "history": {
+    "summary": "Two recent cases with a surprise rise in US stocks. On December 9 USO was flat on the day and 3.5% lower five sessions later. On December 23 it fell 3.6%, but easing fear of US strikes on Iran was a main reason.",
+    "cases": [
+     {
+      "date": "2026-12-09",
+      "event": "Official figures: stocks up 2.4 million barrels, more than expected",
+      "symbol": "USO",
+      "d0": 0.04,
+      "d1": -0.61,
+      "d5": -3.52,
+      "d20": null
+     },
+     {
+      "date": "2026-12-23",
+      "event": "Surprise rise in stocks, and Trump said no immediate plan to strike Iran",
+      "symbol": "USO",
+      "d0": -3.59,
+      "d1": -4.61,
+      "d5": null,
+      "d20": null
+     }
+    ],
+    "limits": "Only two cases, both this month, and both rises were much smaller than 8.5 million barrels. Other oil news came at the same time."
+   },
+   "challenge": {
+    "news": "The 8.5 million barrel rise is an industry survey figure, not the official one. The survey post is timed 1:45 PM Pacific on December 29, after the stock market close, and I found no price path showing how much of the fall followed it.",
+    "strongest_counter": "Oil had already fallen four sessions in a row before the survey, and expectations of too much supply in 2027 were weighing on it too, so the survey may explain only part of today's drop. President Trump is also reportedly considering new military operations against Iran, which could quickly reverse the fall.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n2",
+   "title": "Fed minutes at 11:00 AM Pacific, with the 10-year yield near 5.10%",
+   "category": "fed",
+   "impact": "high",
+   "tickers": [
+    "TLT",
+    "SPY",
+    "QQQ"
+   ],
+   "what": "The Fed publishes the minutes of its December 8 and 9 meeting today. Officials voted 12 to 0 then to raise rates to 4.00% to 4.25%, but they are split on how far to go in 2027. Investors will look for how firmly officials back another rise on January 27, which markets put at about 84%. The 10-year yield was near 5.10% on December 30, up about 0.03 points.",
+   "why_it_matters": "Signs of more rate rises would push borrowing costs up and weigh on expensive stocks, and signs of doubt would do the opposite.",
+   "posts": [
+    {
+     "handle": "DeItaone",
+     "url": "https://x.com/DeItaone/status/2138220106991739316",
+     "posted": "2026-12-30T10:26:14Z",
+     "says": "Lists the minutes, the Chicago survey and oil stocks among today's main events."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "Longbridge: what to watch in the minutes",
+     "url": "https://longbridge.com/en/news/309835854"
+    },
+    {
+     "name": "Trading Economics: 10-year yield",
+     "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    }
+   ],
+   "reaction": "The long bond fund TLT was about $79.12 at 3:29 AM Pacific, 0.4% below its December 29 close of $79.45. This is before the minutes, so it is not a reaction to them.",
+   "history": {
+    "summary": "In 6 past releases of Fed minutes while rates were rising or about to rise, the long Treasury bond fund TLT's median move was +0.4% on the first day and +2.0% after five more sessions. It rose on the first day in 4 of 6. That gives no support to the idea that such minutes usually hurt bonds.",
+    "cases": [
+     {
+      "date": "2017-01-04",
+      "event": "Minutes of the December 2016 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 0.38,
+      "d1": 1.96,
+      "d5": 2.11,
+      "d20": -0.49
+     },
+     {
+      "date": "2018-01-03",
+      "event": "Minutes of the December 2017 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 0.48,
+      "d1": 0.46,
+      "d5": -1.35,
+      "d20": -3.82
+     },
+     {
+      "date": "2022-01-05",
+      "event": "Minutes of the December 2021 meeting (no rise yet, but rises signalled)",
+      "symbol": "TLT",
+      "d0": -0.54,
+      "d1": -0.29,
+      "d5": -0.48,
+      "d20": -1.82
+     },
+     {
+      "date": "2023-01-04",
+      "event": "Minutes of the December 2022 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 1.37,
+      "d1": 1.79,
+      "d5": 4.16,
+      "d20": 6.76
+     },
+     {
+      "date": "2026-08-19",
+      "event": "Minutes of the July 2026 meeting (no rise yet, but many officials saw higher rates ahead)",
+      "symbol": "TLT",
+      "d0": 1.67,
+      "d1": 0.83,
+      "d5": 2.01,
+      "d20": 0.15
+     },
+     {
+      "date": "2026-10-07",
+      "event": "Minutes of the September 2026 meeting (first rise since 2023)",
+      "symbol": "TLT",
+      "d0": -0.17,
+      "d1": 0.76,
+      "d5": 2.08,
+      "d20": 5.8
+     }
+    ],
+    "limits": "Minutes come out at 2 p.m. Eastern, so the day's move includes hours of trading before them, and early January jobs data affected several of the five-session results. Stocks were mixed: SPY rose on 4 of the 6 days but fell 1.9% on January 5, 2022. A January rise is already about 85% expected."
+   },
+   "challenge": {
+    "news": "The time, the 12 to 0 vote, the rate range and the 84% odds all check out. The yield differs within the same source page: 5.10% in its table, about 5.06% in its text.",
+    "strongest_counter": "The minutes describe a meeting three weeks old, and a January rise is already about 84% expected, so they may move little. The jobs report on January 8 could matter more.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n3",
+   "title": "Tesla's Shanghai plant built about 1 million cars in a year",
+   "category": "company",
+   "impact": "low",
+   "tickers": [
+    "TSLA"
+   ],
+   "what": "CarNewsChina reported about 1 million cars built in the 12 months to December 7. An X account now calls it the first time the plant has done that in a single year, which we could not confirm. Cars built are not cars delivered.",
+   "why_it_matters": "It hints at strong output before the delivery report expected around January 2, but it does not tell us that number.",
+   "posts": [
+    {
+     "handle": "wallstengine",
+     "url": "https://x.com/wallstengine/status/2138258081717063728",
+     "posted": "2026-12-30T12:57:08Z",
+     "says": "Says the Shanghai plant made 1 million cars in one year, a first."
+    },
+    {
+     "handle": "SawyerMerritt",
+     "url": "https://x.com/SawyerMerritt/status/2138132681636598196",
+     "says": "Lists four more countries approving Tesla's supervised driving software. Not confirmed, and he holds the stock.",
+     "posted": "2026-12-30T04:38:50Z"
+    }
+   ],
+   "verification": "reported",
+   "confirmed_by": [
+    {
+     "name": "CarNewsChina: 5 millionth car",
+     "url": "https://carnewschina.com/2026/12/07/tesla-shanghai-produced-the-5-millionth-ev-in-china-as-capacity-accelerates/"
+    },
+    {
+     "name": "Shanghai government: 4 millionth car",
+     "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20251209/a4027762b8034a5c90cb6f78ee5c1c9c.html"
+    }
+   ],
+   "reaction": "Tesla was about $387.00 at 4:53 AM Pacific, up 0.7%. That was a few minutes before the post, so the post did not cause it.",
+   "history": {
+    "summary": "After the last 5 fourth-quarter delivery reports, Tesla's median move was -2.6% on the first day and -2.3% after five more sessions. It fell on the first day in 4 of 5, and the first-day moves ranged from -12.2% to +13.5%.",
+    "cases": [
+     {
+      "date": "2022-01-03",
+      "event": "Q4 2021 deliveries, published Sunday Jan 2: well above forecasts",
+      "symbol": "TSLA",
+      "d0": 13.53,
+      "d1": 8.78,
+      "d5": 0.13,
+      "d20": -11.88
+     },
+     {
+      "date": "2023-01-03",
+      "event": "Q4 2022 deliveries, published over the holiday weekend on Jan 2: below forecasts",
+      "symbol": "TSLA",
+      "d0": -12.24,
+      "d1": -7.74,
+      "d5": -3.52,
+      "d20": 47.27
+     },
+     {
+      "date": "2024-01-02",
+      "event": "Q4 2023 deliveries: slightly above forecasts",
+      "symbol": "TSLA",
+      "d0": -0.02,
+      "d1": -4.04,
+      "d5": -5.44,
+      "d20": -24.63
+     },
+     {
+      "date": "2025-01-02",
+      "event": "Q4 2024 deliveries: below forecasts, first yearly fall",
+      "symbol": "TSLA",
+      "d0": -6.08,
+      "d1": 1.63,
+      "d5": -2.25,
+      "d20": -4.99
+     },
+     {
+      "date": "2026-01-02",
+      "event": "Q4 2025 deliveries: 418,227, below Tesla's own collected forecast of 422,850",
+      "symbol": "TSLA",
+      "d0": -2.59,
+      "d1": 0.43,
+      "d5": -1.05,
+      "d20": -6.21
+     }
+    ],
+    "limits": "Five cases, with very different results against forecasts. The report itself has not come out yet."
+   },
+   "challenge": {
+    "news": "The claim of a first ever 1 million year rests on one X account. CarNewsChina supports about 1 million cars in the 12 months to December 7, but not a calendar year or a first.",
+    "strongest_counter": "This is mostly old news: the 5 millionth car on December 7, a year after the 4 millionth, already implied it. Cars built in Shanghai do not tell us how many Tesla delivered worldwide.",
+    "verdict": "weakened"
+   }
+  }
+ ],
+ "predictions": [],
+ "calendar": [
+  {
+   "date": "2026-12-30",
+   "time": "6:45 AM Pacific",
+   "event": "Chicago business survey for December",
+   "why": "A strong number would support higher rates"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "morning",
+   "event": "Official US oil stock figures",
+   "why": "Shows whether the big rise in the industry survey was real"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:00 AM Pacific",
+   "event": "Minutes of the December Fed meeting",
+   "why": "Shows how firm officials are on another rate rise in January"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "5:30 AM Pacific",
+   "event": "Weekly jobless claims",
+   "why": "Few claims would support another rate rise"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "event": "US markets closed. The AI chip export bill is due to become law",
+   "why": "Watch for China's answer over the long weekend"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "event": "Tesla fourth-quarter deliveries (expected)",
+   "why": "One average is 479,600, and bank forecasts run from 482,500 to 510,000"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "event": "First trading day of 2027",
+   "why": "First reaction to Tesla's number and to any weekend news"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "",
+   "event": "US job openings",
+   "why": "A sign of how strong the job market is"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "",
+   "event": "US jobs report for December",
+   "why": "The biggest number before the January Fed decision"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "11:00 AM Pacific",
+   "event": "Fed decision",
+   "why": "Markets see an over 80% chance of a rise"
+  }
+ ],
+ "coverage": {
+  "accounts_checked": [
+   "@Reuters",
+   "@FirstSquawk",
+   "@DeItaone",
+   "@wallstengine",
+   "@michaeljburry",
+   "@BillAckman",
+   "@DanielTNiles",
+   "@SawyerMerritt",
+   "@NickTimiraos"
+  ],
+  "accounts_failed": [],
+  "notes": "Nine of the ten core X accounts were opened, signed out, showing about five recent posts each; @TheBlockCo was not, to save usage. Burry, Ackman, Niles and Timiraos had no new posts about stocks or the Fed. No new prediction: the skeptic found no edge over the usual rate in the one we drafted on oil. The market table shows December 29 closes. Prices before the open, Pacific time: SPY $737.05 (5:39 AM), QQQ $677.77 (5:40 AM), USO $130.37 (5:29 AM), TLT $79.12 (3:29 AM); none was available for SMH. One X account also reports a theft of about $36 million at the crypto network Bittensor, which we did not confirm."
+ }
+}

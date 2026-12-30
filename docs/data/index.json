@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-30-preopen",
+   "date": "2026-12-30",
+   "session": "preopen",
+   "published_at": "2026-12-30T05:47:14-08:00",
+   "headline": "Oil falls again before the open after a survey shows a big rise in US stocks of crude",
+   "items": 3,
+   "high": 1
+  },
+  {
    "id": "2026-12-29-close",
    "date": "2026-12-29",
    "session": "close",
