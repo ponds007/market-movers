@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-30-close",
+   "date": "2026-12-30",
+   "session": "close",
+   "published_at": "2026-12-30T14:26:42-08:00",
+   "headline": "US stocks fall before the Fed minutes, which show almost all officials expect more rate rises",
+   "items": 5,
+   "high": 1
+  },
+  {
    "id": "2026-12-30-preopen",
    "date": "2026-12-30",
    "session": "preopen",

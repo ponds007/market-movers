@@ -1,0 +1,470 @@
+{
+ "id": "2026-12-30-close",
+ "date": "2026-12-30",
+ "session": "close",
+ "published_at": "2026-12-30T14:26:42-08:00",
+ "headline": "US stocks fall before the Fed minutes, which show almost all officials expect more rate rises",
+ "summary": "The S&P 500 fund SPY fell 0.9% and Nvidia fell 2.5% on December 30. Most of both falls came before the Fed minutes at 11:00 AM Pacific, and bonds and stocks moved little in the hour after them. Oil fell about 2%: official figures confirmed a rise in US crude stocks, but most of the drop came before them. Tesla rose 0.8%; its own survey of analysts points to about 482,000 cars delivered this quarter.",
+ "market": [
+  {
+   "symbol": "SPY",
+   "label": "S&P 500 fund (SPY)",
+   "price": 729.61,
+   "change_pct": -0.9,
+   "asof": "2026-12-30T16:00:00-05:00"
+  },
+  {
+   "symbol": "QQQ",
+   "label": "Nasdaq 100 fund (QQQ)",
+   "price": 669.55,
+   "change_pct": -0.77,
+   "asof": "2026-12-30T16:00:00-05:00"
+  },
+  {
+   "symbol": "SMH",
+   "label": "Chip fund (SMH)",
+   "price": 437.4,
+   "change_pct": -1.49,
+   "asof": "2026-12-30T16:00:00-05:00"
+  },
+  {
+   "symbol": "USO",
+   "label": "Oil fund (USO)",
+   "price": 130.31,
+   "change_pct": -2.12,
+   "asof": "2026-12-30T16:00:00-05:00"
+  },
+  {
+   "symbol": "GLD",
+   "label": "Gold fund (GLD)",
+   "price": 322.24,
+   "change_pct": -0.62,
+   "asof": "2026-12-30T16:00:00-05:00"
+  },
+  {
+   "symbol": "TLT",
+   "label": "Long bonds (TLT)",
+   "price": 79.17,
+   "change_pct": -0.35,
+   "asof": "2026-12-30T16:00:00-05:00"
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "TSLA",
+   "label": "Tesla",
+   "price": 387.41,
+   "change_pct": 0.83,
+   "asof": "2026-12-30T16:00:00-05:00",
+   "note": "Rose while the market fell. The fourth-quarter delivery report is expected around Saturday, January 2. Our open prediction needs a close below $370 on January 4."
+  },
+  {
+   "symbol": "NVDA",
+   "label": "Nvidia",
+   "price": 136.58,
+   "change_pct": -2.52,
+   "asof": "2026-12-30T16:00:00-05:00",
+   "note": "Our open prediction needs a close above $140 on January 5. From today's close that is a 2.5% rise. In the past, Nvidia managed that over three sessions about 34% of the time; we published 64%."
+  },
+  {
+   "symbol": "ETH/USD",
+   "label": "Ethereum",
+   "price": 1589.42,
+   "change_pct": 3.36,
+   "asof": "2026-12-30T14:21:00-08:00",
+   "note": "Change is since midnight UTC. The one market report we read names no cause. Our open prediction needs a close above $1,500 on January 4."
+  }
+ ],
+ "items": [
+  {
+   "id": "n1",
+   "title": "Fed minutes: almost all officials expect more rate rises",
+   "category": "fed",
+   "impact": "high",
+   "tickers": [
+    "TLT",
+    "SPY",
+    "QQQ"
+   ],
+   "what": "The Fed published the minutes of its December 8 and 9 meeting at 11:00 AM Pacific. All officials backed the quarter-point rise, and almost all thought more rises would likely be needed. Most said progress on inflation had stalled. A couple saw some merit in a half-point rise but chose the quarter point. No new decision was made; the next one is on January 27.",
+   "why_it_matters": "Higher rates raise borrowing costs and weigh on expensive stocks, but the news has to be a surprise to move prices.",
+   "posts": [
+    {
+     "handle": "FirstSquawk",
+     "url": "https://x.com/FirstSquawk/status/2138350137336578144",
+     "posted": "2026-12-30T19:02:56Z",
+     "says": "Summary three minutes after release: all backed the December rise, almost all see more as likely."
+    },
+    {
+     "handle": "NickTimiraos",
+     "url": "https://x.com/NickTimiraos/status/2138351388040294757",
+     "posted": "2026-12-30T19:07:54Z",
+     "says": "Points to a passage where several officials discussed how the Fed should explain its decisions."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "Federal Reserve: official minutes",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+     "name": "Yahoo Finance: gradual rises, bigger ones possible",
+     "url": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
+    },
+    {
+     "name": "Proactive: minutes signal more rises",
+     "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html"
+    }
+   ],
+   "reaction": "Small. SPY was about $728.70 just before the release and fell to a low of $726.93 around 11:40 AM Pacific, down 0.2%; it closed higher, at $729.61. It had opened at $736.42, so most of the day's 0.9% fall came before the minutes. The bond fund TLT went from about $79.23 to $79.33 at 11:25 AM and closed at $79.17.",
+   "history": {
+    "summary": "In 6 past releases of Fed minutes while rates were rising or about to rise, TLT's median move was +0.4% on the day and +2.0% after five more sessions. SPY's was +0.4% on the day and +0.3% after five more, with 3 of 6 lower by then. The past gives no clear direction for stocks.",
+    "cases": [
+     {
+      "date": "2017-01-04",
+      "event": "Minutes of the December 2016 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 0.38,
+      "d1": 1.96,
+      "d5": 2.11,
+      "d20": -0.49
+     },
+     {
+      "date": "2018-01-03",
+      "event": "Minutes of the December 2017 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 0.48,
+      "d1": 0.46,
+      "d5": -1.35,
+      "d20": -3.82
+     },
+     {
+      "date": "2022-01-05",
+      "event": "Minutes of the December 2021 meeting (no rise yet, but rises signalled)",
+      "symbol": "TLT",
+      "d0": -0.54,
+      "d1": -0.29,
+      "d5": -0.48,
+      "d20": -1.82
+     },
+     {
+      "date": "2023-01-04",
+      "event": "Minutes of the December 2022 meeting (rate raised)",
+      "symbol": "TLT",
+      "d0": 1.37,
+      "d1": 1.79,
+      "d5": 4.16,
+      "d20": 6.76
+     },
+     {
+      "date": "2026-08-19",
+      "event": "Minutes of the July 2026 meeting (no rise yet, but many officials saw higher rates ahead)",
+      "symbol": "TLT",
+      "d0": 1.67,
+      "d1": 0.83,
+      "d5": 2.01,
+      "d20": 0.15
+     },
+     {
+      "date": "2026-10-07",
+      "event": "Minutes of the September 2026 meeting (first rise since 2023)",
+      "symbol": "TLT",
+      "d0": -0.17,
+      "d1": 0.76,
+      "d5": 2.08,
+      "d20": 5.8
+     }
+    ],
+    "limits": "The day's move includes hours of trading before the minutes come out, and January jobs data affected several of the later results. Today TLT fell 0.35% and SPY 0.9%, mostly before the release."
+   },
+   "challenge": {
+    "news": "The main claims match the official minutes. What is unproven is that the minutes moved prices at all.",
+    "strongest_counter": "The minutes describe a meeting three weeks ago, and officials' published forecasts had already pointed to more rises. The text also says decisions depend on new data, and officials named weaker technology shares and softer activity as risks. So this may be old news rather than a new signal.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n2",
+   "title": "Nvidia falls 2.5% and chip stocks drop, with no new cause found",
+   "category": "company",
+   "impact": "medium",
+   "tickers": [
+    "NVDA",
+    "SMH"
+   ],
+   "what": "Nvidia closed at $136.58, and other chip stocks fell too. One market report blames the coming US limits on AI chip sales to China and the outlook for more Fed rate rises. Both were known before today, so they do not explain why the fall came now. The limits are due to become law on January 1; that has not happened yet.",
+   "why_it_matters": "Nvidia is on the watchlist and has a big weight in the main stock indexes.",
+   "posts": [
+    {
+     "handle": "Reuters",
+     "url": "https://x.com/Reuters/status/2138316734658429049",
+     "posted": "2026-12-30T16:50:12Z",
+     "says": "From the morning: big technology and chip stocks swing before the Fed minutes."
+    }
+   ],
+   "verification": "reported",
+   "confirmed_by": [
+    {
+     "name": "Trading Economics: US stock market",
+     "url": "https://tradingeconomics.com/united-states/stock-market"
+    }
+   ],
+   "reaction": "Nvidia opened at $140.39 and was near $137.26 ten minutes later. It was already about $136.23 just before the Fed minutes and closed at $136.58, so the minutes did not cause the fall. The chip fund SMH fell 1.5%.",
+   "history": {
+    "summary": "No reliable precedent: we found a price move but no new event to compare it with.",
+    "cases": [],
+    "limits": "Without a clear cause, past reactions would not tell us much."
+   },
+   "challenge": {
+    "news": "No confirmed cause was found. The one market report offers China limits and higher rates as reasons, and the linked Reuters post only says chip stocks were swinging in the morning; it does not mention Nvidia or a cause.",
+    "strongest_counter": "This may need no news: Nvidia moved at least this much, up or down, on about 32% of trading days in 2026, and the whole market was weaker. The Fed minutes cannot explain it, because most of the fall came before they were published.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n3",
+   "title": "Oil falls about 2%. Official figures later confirm more US crude in storage",
+   "category": "macro",
+   "impact": "medium",
+   "tickers": [
+    "USO"
+   ],
+   "what": "US government figures published at 7:30 AM Pacific show crude stocks up about 5.0 million barrels in the week to December 25. Forecasts had ranged from a fall of 0.5 million to a fall of 2.1 million. Tuesday's industry survey had shown a rise of 8.5 million. Diesel and heating oil stocks rose 4.4 million barrels, and gasoline fell 0.5 million.",
+   "why_it_matters": "More oil in storage helps keep fuel costs and inflation down while the Fed is raising rates.",
+   "posts": [
+    {
+     "handle": "FirstSquawk",
+     "url": "https://x.com/FirstSquawk/status/2138028744464077155",
+     "posted": "2026-12-29T21:45:49Z",
+     "says": "From Tuesday: the industry survey, up 8.5 million barrels. It is not the official figure."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "BOE Report: official US stock figures",
+     "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
+    },
+    {
+     "name": "Oil & Gas 360: oil falls more than 2%",
+     "url": "https://www.oilandgas360.com/oil-prices-fall-more-than-2-as-rising-u-s-inventories-pressure-markets/"
+    }
+   ],
+   "reaction": "Little to the official figures. USO opened at $130.70, already 1.8% below Tuesday's close of $133.13, was about $129.96 when they came out and closed at $130.31, down 2.1%.",
+   "history": {
+    "summary": "No reliable precedent: only two recent cases. On December 9 USO was flat on the day and 3.5% lower five sessions later. On December 23 it fell 3.6%, but easing fear of US strikes on Iran was a main reason.",
+    "cases": [
+     {
+      "date": "2026-12-09",
+      "event": "Official figures: stocks up 2.4 million barrels, more than expected",
+      "symbol": "USO",
+      "d0": 0.04,
+      "d1": -0.61,
+      "d5": -3.52,
+      "d20": null
+     },
+     {
+      "date": "2026-12-23",
+      "event": "Surprise rise in stocks, and Trump said no immediate plan to strike Iran",
+      "symbol": "USO",
+      "d0": -3.59,
+      "d1": -4.61,
+      "d5": null,
+      "d20": null
+     }
+    ],
+    "limits": "Two cases, both this month, both with much smaller rises in stocks, and other oil news came at the same time."
+   },
+   "challenge": {
+    "news": "The 5.0 million barrel rise is confirmed. That it caused the price fall is not: oil was already down before the official figures came out.",
+    "strongest_counter": "The official rise was smaller than the 8.5 million in Tuesday's survey, so it could count as mild relief for oil prices. One report also says the government's emergency reserve fell 3.7 million barrels, which offsets much of the rise, and expectations of too much oil in 2027 may matter more.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n4",
+   "title": "Tesla's own survey of analysts: about 482,000 deliveries this quarter",
+   "category": "company",
+   "impact": "medium",
+   "tickers": [
+    "TSLA"
+   ],
+   "what": "Tesla has published the average forecast of 28 analysts for the fourth quarter: 481,871 cars, with a middle estimate of 484,831. It was reportedly posted on December 29. That would be about 15% more than the 418,227 delivered a year earlier. These are analysts' forecasts, not Tesla's result, which is expected around January 2.",
+   "why_it_matters": "It sets the number that Tesla's delivery report will be judged against.",
+   "posts": [
+    {
+     "handle": "SawyerMerritt",
+     "url": "https://x.com/SawyerMerritt/status/2138328248098374081",
+     "posted": "2026-12-30T17:35:57Z",
+     "says": "Lists US waiting times for new orders, mostly 3 to 5 months. He does not mention the survey, and he holds the stock."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "EVXL: Tesla's own survey",
+     "url": "https://evxl.co/2026/12/30/tesla-own-q4-consensus-481871-short-of-record-year/"
+    },
+    {
+     "name": "The EV Report: analysts expect 481,871",
+     "url": "https://theevreport.com/tesla-q4-2026-delivery-consensus"
+    }
+   ],
+   "reaction": "Tesla closed at $387.41, up 0.8%, after opening at $388.00. We do not know what time the survey was posted, so we cannot say it moved the price.",
+   "history": {
+    "summary": "After the last 5 fourth-quarter delivery reports, Tesla's median move was -2.6% on the first day and -2.3% after five more sessions. It fell on the first day in 4 of 5, and the first-day moves ranged from -12.2% to +13.5%.",
+    "cases": [
+     {
+      "date": "2022-01-03",
+      "event": "Q4 2021 deliveries, published Sunday Jan 2: well above forecasts",
+      "symbol": "TSLA",
+      "d0": 13.53,
+      "d1": 8.78,
+      "d5": 0.13,
+      "d20": -11.88
+     },
+     {
+      "date": "2023-01-03",
+      "event": "Q4 2022 deliveries, published over the holiday weekend on Jan 2: below forecasts",
+      "symbol": "TSLA",
+      "d0": -12.24,
+      "d1": -7.74,
+      "d5": -3.52,
+      "d20": 47.27
+     },
+     {
+      "date": "2024-01-02",
+      "event": "Q4 2023 deliveries: slightly above forecasts",
+      "symbol": "TSLA",
+      "d0": -0.02,
+      "d1": -4.04,
+      "d5": -5.44,
+      "d20": -24.63
+     },
+     {
+      "date": "2025-01-02",
+      "event": "Q4 2024 deliveries: below forecasts, first yearly fall",
+      "symbol": "TSLA",
+      "d0": -6.08,
+      "d1": 1.63,
+      "d5": -2.25,
+      "d20": -4.99
+     },
+     {
+      "date": "2026-01-02",
+      "event": "Q4 2025 deliveries: 418,227, below Tesla's own collected forecast of 422,850",
+      "symbol": "TSLA",
+      "d0": -2.59,
+      "d1": 0.43,
+      "d5": -1.05,
+      "d20": -6.21
+     }
+    ],
+    "limits": "Five cases, with very different results against forecasts. The report itself has not come out yet."
+   },
+   "challenge": {
+    "news": "Two news sites give the same figures and date and both link to Tesla's page. We did not open Tesla's own page, and neither site gives the time it was posted.",
+    "strongest_counter": "The average is a collection of outside forecasts, and Tesla does not endorse them. Investors may already expect a different number, so beating 481,871 would not guarantee a rise: Tesla fell on the first day after 4 of the last 5 fourth-quarter reports.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n5",
+   "title": "Unconfirmed: Trump is said to have signed a law speeding up Taiwan arms sales",
+   "category": "geopolitics",
+   "impact": "low",
+   "tickers": [
+    "SMH"
+   ],
+   "what": "One X account says President Trump signed the law on December 30. Congress finished passing the bill on December 16, but we found no news report of a signature. The law shortens a review. It does not release the $14 billion arms package that has been on hold.",
+   "why_it_matters": "It could add to the strain with China just before the chip limits are due on January 1.",
+   "posts": [
+    {
+     "handle": "wallstengine",
+     "url": "https://x.com/wallstengine/status/2138373414666768792",
+     "says": "Says Trump signed a law speeding up US arms sales to Taiwan.",
+     "posted": "2026-12-30T20:35:25Z"
+    }
+   ],
+   "verification": "unverified",
+   "confirmed_by": [
+    {
+     "name": "IntelliNews, December 22: passed by Congress, not yet signed",
+     "url": "https://www.intellinews.com/us-congress-gives-taiwan-15-day-arms-review-but-14bn-deal-stays-frozen/"
+    }
+   ],
+   "reaction": "None that we can tie to it. The post came 25 minutes before the close.",
+   "history": {
+    "summary": "We did not check past cases, because the signature itself is not confirmed.",
+    "cases": []
+   },
+   "challenge": {
+    "news": "The signature rests on one account.",
+    "strongest_counter": "Even if it is signed, no new weapons are approved by it, and China's foreign ministry did not mention the bill at its briefings right after it passed.",
+    "verdict": "weakened"
+   }
+  }
+ ],
+ "predictions": [],
+ "calendar": [
+  {
+   "date": "2026-12-31",
+   "time": "5:30 AM Pacific",
+   "event": "Weekly jobless claims",
+   "why": "Few claims would support another rate rise"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "event": "US markets closed. The AI chip export bill is due to become law",
+   "why": "Watch for China's answer over the long weekend"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "event": "Tesla fourth-quarter deliveries (expected)",
+   "why": "The average in Tesla's own survey of 28 analysts is 481,871 cars"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "event": "First trading day of 2027",
+   "why": "First reaction to Tesla's number and to any weekend news"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "",
+   "event": "US job openings",
+   "why": "A sign of how strong the job market is"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "",
+   "event": "US jobs report for December",
+   "why": "The biggest number before the January Fed decision"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "11:00 AM Pacific",
+   "event": "Fed decision",
+   "why": "Markets see an over 80% chance of a rise"
+  }
+ ],
+ "coverage": {
+  "accounts_checked": [
+   "@michaeljburry",
+   "@BillAckman",
+   "@DanielTNiles",
+   "@NickTimiraos",
+   "@FirstSquawk",
+   "@SawyerMerritt",
+   "@Reuters",
+   "@wallstengine",
+   "@TheBlockCo",
+   "@DeItaone"
+  ],
+  "accounts_failed": [],
+  "notes": "All ten core X accounts were opened, signed out, showing about five posts each. Burry, Ackman and Niles had no new posts about stocks. No new prediction: we found no good reason to differ from the usual rates. Cuba: President Trump says talks are going well and that the US has given Cuba its terms; we saw no report of a new US strike since the first ones this week. Iran: its military says tankers hit mines near the Strait of Hormuz on December 29. That is Iran's claim, seen in one news summary. President Trump is reportedly weighing new strikes; we saw no report of a decision. China: we found no new step, but did not search for it separately. The Chicago business survey fell to 53.9 in December from 57.4, below the 56.6 forecast; we have this from one data site only. One search for new filings by well-known investors found nothing new. The skeptic read the official Fed minutes and made 5 corrections."
+ }
+}
