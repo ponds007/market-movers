@@ -1,15 +1,24 @@
 {
- "open": 7,
+ "open": 8,
  "overall": {
-  "n": 1,
+  "n": 2,
   "hits": 1,
-  "expected_hits": 0.6,
-  "brier": 0.1444,
-  "brier_base": 0.1303,
-  "brier_before_skeptic": 0.1849,
-  "skill": -0.108
+  "expected_hits": 1.0,
+  "brier": 0.1522,
+  "brier_base": 0.1358,
+  "brier_before_skeptic": 0.1724,
+  "skill": -0.121
  },
  "by_category": {
+  "fed": {
+   "n": 1,
+   "hits": 0,
+   "expected_hits": 0.4,
+   "brier": 0.16,
+   "brier_base": 0.1414,
+   "brier_before_skeptic": 0.16,
+   "skill": -0.132
+  },
   "macro": {
    "n": 1,
    "hits": 1,
@@ -38,9 +47,9 @@
   {
    "from": 0.4,
    "to": 0.6,
-   "n": 0,
-   "said": null,
-   "happened": null
+   "n": 1,
+   "said": 0.4,
+   "happened": 0.0
   },
   {
    "from": 0.6,

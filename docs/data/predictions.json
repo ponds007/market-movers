@@ -123,7 +123,11 @@
    "made_at": "2026-12-28T21:23:36-08:00",
    "report_id": "2026-12-28-close",
    "k_used": 1.0,
-   "status": "open"
+   "status": "miss",
+   "outcome_price": 77.81,
+   "brier": 0.16,
+   "brier_base": 0.1414,
+   "brier_initial": 0.16
   },
   {
    "id": "2026-12-29-preopen-p1",
@@ -201,6 +205,56 @@
    "p": 0.25,
    "made_at": "2026-12-29T14:28:48-08:00",
    "report_id": "2026-12-29-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-31-close-p1",
+   "item_id": "n3",
+   "symbol": "GM",
+   "category": "policy",
+   "claim": "GM closes below $88 on January 8",
+   "rule": {
+    "type": "close_below",
+    "level": 88.0
+   },
+   "due": "2027-01-08",
+   "days": 5,
+   "ref_price": 90.32,
+   "base_rate": 0.24,
+   "p_initial": 0.28,
+   "p_raw": 0.25,
+   "skeptic": "The tariff is smaller than the 50% threatened, and US content in qualifying cars is not taxed. After the August threat, GM was down 1.8% after five more sessions, less than the 2.6% fall needed here. Cut from 28% to 25%: the forecaster's past cases were picked by hand and should not move the odds.",
+   "why": "This needs a fall of 2.6%. The usual rate is 24%. The higher tariff hurts GM, but it is smaller than the 50% threat, spares US content in qualifying cars and has no start date, so we stay close to the usual rate.",
+   "wrong_if": "Investors are relieved that the tariff is below 50%, or the start is delayed or softened.",
+   "p": 0.25,
+   "made_at": "2026-12-31T14:25:35-08:00",
+   "report_id": "2026-12-31-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-31-close-p2",
+   "item_id": "n1",
+   "symbol": "SPY",
+   "category": "macro",
+   "claim": "The S&P 500 fund SPY closes above $725 on January 8",
+   "rule": {
+    "type": "close_above",
+    "level": 725.0
+   },
+   "due": "2027-01-08",
+   "days": 5,
+   "ref_price": 723.09,
+   "base_rate": 0.538,
+   "p_initial": 0.52,
+   "p_raw": 0.52,
+   "skeptic": "Rising oil and bond yields, a possible Iran decision and the jobs report could all keep SPY below $725. On the other side, it needs only a 0.3% rise. No change. Both usual rates were rerun and match: 53.8% since 2016 and 52.8% since 2025.",
+   "why": "This needs a rise of 0.3%. The usual rate is 54%, or 53% using only prices since 2025. We go slightly lower because an Iran decision could come over the long weekend and the jobs report lands on the due date.",
+   "wrong_if": "Iran tension eases and oil falls back, or a softer jobs report calms worries about rate rises.",
+   "p": 0.52,
+   "made_at": "2026-12-31T14:25:35-08:00",
+   "report_id": "2026-12-31-close",
    "k_used": 1.0,
    "status": "open"
   }

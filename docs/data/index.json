@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-31-close",
+   "date": "2026-12-31",
+   "session": "close",
+   "published_at": "2026-12-31T14:25:35-08:00",
+   "headline": "Stocks end 2026 with a fall as oil jumps; Trump says no decision yet on Iran, then raises Canadian car tariffs",
+   "items": 5,
+   "high": 3
+  },
+  {
    "id": "2026-12-31-midday",
    "date": "2026-12-31",
    "session": "midday",

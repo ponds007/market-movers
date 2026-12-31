@@ -1,0 +1,440 @@
+{
+ "id": "2026-12-31-close",
+ "date": "2026-12-31",
+ "session": "close",
+ "published_at": "2026-12-31T14:25:35-08:00",
+ "headline": "Stocks end 2026 with a fall as oil jumps; Trump says no decision yet on Iran, then raises Canadian car tariffs",
+ "summary": "The S&P 500 fund SPY fell 0.9% on the last trading day of 2026, and the oil fund USO rose 4.5%. President Trump says he has not decided on new strikes on Iran. After the close, he raised the tariff on Canadian cars to 35% from 25%, less than the 50% he had threatened. It has not started yet. US markets are closed Friday and reopen Monday, January 4.",
+ "market": [
+  {
+   "symbol": "SPY",
+   "label": "S&P 500 fund (SPY)",
+   "price": 723.09,
+   "change_pct": -0.89,
+   "asof": "2026-12-31T16:00:00-05:00"
+  },
+  {
+   "symbol": "QQQ",
+   "label": "Nasdaq 100 fund (QQQ)",
+   "price": 662.41,
+   "change_pct": -1.08,
+   "asof": "2026-12-31T16:00:00-05:00"
+  },
+  {
+   "symbol": "SMH",
+   "label": "Chip fund (SMH)",
+   "price": 431.26,
+   "change_pct": -1.35,
+   "asof": "2026-12-31T16:00:00-05:00"
+  },
+  {
+   "symbol": "USO",
+   "label": "Oil fund (USO)",
+   "price": 136.22,
+   "change_pct": 4.54,
+   "asof": "2026-12-31T16:00:00-05:00"
+  },
+  {
+   "symbol": "TLT",
+   "label": "Long bonds (TLT)",
+   "price": 77.81,
+   "change_pct": -1.72,
+   "asof": "2026-12-31T16:00:00-05:00"
+  },
+  {
+   "symbol": "CPER",
+   "label": "Copper fund (CPER)",
+   "price": 35.81,
+   "change_pct": 10.02,
+   "asof": "2026-12-31T16:00:00-05:00"
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "TSLA",
+   "label": "Tesla",
+   "price": 389.78,
+   "change_pct": 0.58,
+   "asof": "2026-12-31T16:00:00-05:00",
+   "note": "Rose while the market fell. Fourth-quarter deliveries are expected around January 2, when US markets are closed. Our open prediction needs a close below $370 on January 4."
+  },
+  {
+   "symbol": "NVDA",
+   "label": "Nvidia",
+   "price": 134.78,
+   "change_pct": -1.38,
+   "asof": "2026-12-31T16:00:00-05:00",
+   "note": "Fell about as much as the chip fund. We found no new Nvidia news today. Our open prediction needs a close above $140 on January 5, a rise of 3.9% in two sessions."
+  },
+  {
+   "symbol": "ETH/USD",
+   "label": "Ethereum",
+   "price": 1608.02,
+   "change_pct": 0.74,
+   "asof": "2026-12-31T14:23:41-08:00",
+   "note": "Not a final price: the day ends at 4:00 PM Pacific. Change is since midnight UTC. We found no new Ethereum news since the midday report. Our open prediction needs a close above $1,500 on January 4."
+  }
+ ],
+ "items": [
+  {
+   "id": "n1",
+   "title": "Stocks and bonds fall on the last trading day of 2026 as oil jumps",
+   "category": "macro",
+   "impact": "high",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "TLT",
+    "USO",
+    "CPER",
+    "FCX"
+   ],
+   "what": "Stocks closed lower but above their worst level of the day. Market reports name dearer oil and the new copper tariff; some also name worry about more Fed rate rises. The S&P 500 still gained about 6% in 2026, although it fell in each of the last four months.",
+   "why_it_matters": "Dearer oil can lift inflation, which gives the Fed more reason to raise rates and weighs on both stocks and bonds.",
+   "posts": [
+    {
+     "handle": "wallstengine",
+     "url": "https://x.com/wallstengine/status/2138755073068900761",
+     "posted": "2026-12-31T21:52:00Z",
+     "says": "The S&P 500 fell every month from September to December, yet ended the year up about 6%."
+    },
+    {
+     "handle": "wallstengine",
+     "url": "https://x.com/wallstengine/status/2138751237957071061",
+     "posted": "2026-12-31T21:36:45Z",
+     "says": "Lists how the main markets did in 2026."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "CNBC: stocks end 2026 on a four-day losing streak",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    },
+    {
+     "name": "NBC News: four-month losing streak",
+     "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
+    },
+    {
+     "name": "Motley Fool: oil and copper tariffs",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    }
+   ],
+   "reaction": "SPY fell as low as $718.71 and closed at $723.09, down 0.9%; at the midday report it was down 1.3%. TLT closed at $77.81, down 1.7%, its low of the day. The copper fund CPER ended up 10.0% and the miner Freeport-McMoRan up 12.5% at $56.28.",
+   "history": {
+    "summary": "We did not calculate past cases: several causes hit on the same day, so no past day is a fair match.",
+    "cases": [],
+    "limits": "Without enough fair cases, past moves tell us little."
+   },
+   "challenge": {
+    "news": "Headlines support the 0.9% fall, the 6% gain for the year, the four-month losing run, and oil and copper tariffs as reasons. One small outlet puts the 10-year yield at 5.21%; we could not confirm it. We did not confirm that market reports named Fed rate worries.",
+    "strongest_counter": "The causes are journalists' explanations, not proof. Thin year-end trading may have made the moves larger.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n2",
+   "title": "Trump says he has made no decision on new strikes on Iran",
+   "category": "geopolitics",
+   "impact": "high",
+   "tickers": [
+    "USO",
+    "SPY"
+   ],
+   "what": "President Trump told Axios that no decision has been made on another large military campaign, after a national security meeting on Wednesday. This adds his own words to the reports in our midday update. We found no report of a new US strike on Iran today.",
+   "why_it_matters": "Markets are closed until Monday, so any decision over the long weekend would hit prices all at once.",
+   "posts": [
+    {
+     "handle": "DeItaone",
+     "url": "https://x.com/DeItaone/status/2138696152614617493",
+     "posted": "2026-12-31T17:57:52Z",
+     "says": "Relays Trump's comment to Axios that nothing has been decided."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "Axios: the original report",
+     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+    },
+    {
+     "name": "Forbes: Trump says no decision on further strikes",
+     "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran/"
+    },
+    {
+     "name": "CNBC: oil's biggest yearly gain in five years",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    }
+   ],
+   "reaction": "USO closed at $136.22, up 4.5%. It was up 5.2% at 9:13 AM Pacific, before the post above, so it gave back only a little.",
+   "history": {
+    "summary": "No reliable precedent for a president saying he is undecided. The midday report lists 14 earlier Iranian tanker claims: USO's median move was +0.5% on the first day and -1.7% after five more sessions.",
+    "cases": [],
+    "limits": "Without enough fair cases, past moves tell us little."
+   },
+   "challenge": {
+    "news": "Axios, the original source, carries the quote in its headline. Searches showed no newer US strike or decision. One Jerusalem Post headline, citing unnamed sources, says he will decide within days.",
+    "strongest_counter": "No decision is not the same as calm. Israel's security cabinet was also reported to be meeting, and Iran's foreign minister says the country is ready for more war.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n3",
+   "title": "US raises the tariff on Canadian cars and key parts to 35%",
+   "category": "policy",
+   "impact": "high",
+   "tickers": [
+    "GM",
+    "F",
+    "TSLA"
+   ],
+   "what": "President Trump signed a proclamation that lifts the tariff on Canadian passenger cars from 25% to 35%. Core Canadian car parts will also pay 35%. He had threatened 50%. It starts within a week after an official Commerce Department notice, and no date is given. Cars and parts that qualify under the USMCA trade deal pay only on their non-US content. A second order lets companies expanding US production import some cars or engines at a lower rate.",
+   "why_it_matters": "GM and Ford build in Canada or buy parts there, so costs could rise; Tesla builds its US cars at home but also buys parts abroad.",
+   "posts": [
+    {
+     "handle": "wallstengine",
+     "url": "https://x.com/wallstengine/status/2138748425529377086",
+     "posted": "2026-12-31T21:25:35Z",
+     "says": "Tariff set at 35%, less than the 50% that had been threatened."
+    },
+    {
+     "handle": "DeItaone",
+     "url": "https://x.com/DeItaone/status/2138758949478277165",
+     "posted": "2026-12-31T22:07:24Z",
+     "says": "Says the proclamation is signed and covers core parts, citing Reuters."
+    },
+    {
+     "handle": "FirstSquawk",
+     "url": "https://x.com/FirstSquawk/status/2138759100322439496",
+     "posted": "2026-12-31T22:08:00Z",
+     "says": "Says no start date was given."
+    }
+   ],
+   "verification": "confirmed",
+   "confirmed_by": [
+    {
+     "name": "White House fact sheet",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+    },
+    {
+     "name": "Reuters via Yahoo",
+     "url": "https://finance.yahoo.com/news/us-raises-tariff-canadian-passenger-214838991.html"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286"
+    },
+    {
+     "name": "White House: second order on US production",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/"
+    }
+   ],
+   "reaction": "No full session yet. The first post we saw came at 1:25 PM Pacific, 25 minutes after the close. GM had closed at $90.32, down 0.3%, and Ford at $12.38, down 0.4%. Ford was about $12.36 in light trading soon after the close.",
+   "history": {
+    "summary": "The closest case is August 2026, when Trump threatened a 50% tariff on Canadian cars. GM fell 1.1% on the first day and was 1.8% lower after five more sessions.",
+    "cases": [
+     {
+      "date": "2026-08-24",
+      "event": "Trump threatened a 50% tariff on Canadian cars",
+      "symbol": "GM",
+      "d0": -1.08,
+      "d1": -2.41,
+      "d5": -1.83,
+      "d20": -5.09
+     }
+    ],
+    "limits": "One case proves little. The date rests on headlines. We removed a longer list from the draft because its cases were picked by hand and included unlike events."
+   },
+   "challenge": {
+    "news": "The White House confirms that it is signed. It is not yet in force: it starts within a week after an official notice. For USMCA-qualifying cars and parts, only non-US content is taxed.",
+    "strongest_counter": "Investors had been warned of 50%, so 35% with a US-content discount could come as a relief. A second order offers lower tariffs to companies that expand US production.",
+    "verdict": "weakened"
+   }
+  },
+  {
+   "id": "n4",
+   "title": "China is expected to answer US chip limits in small steps, as the law comes due",
+   "category": "policy",
+   "impact": "medium",
+   "tickers": [
+    "NVDA",
+    "SMH",
+    "MP"
+   ],
+   "what": "The bill that limits AI chip sales to China is due to become law without Trump's signature on January 1, or January 2 according to Bloomberg. We have not seen it confirmed as done. China's commerce ministry vowed on December 25 to take countermeasures but named none. Chinese government advisers told Bloomberg they expect small steps first.",
+   "why_it_matters": "A strong Chinese answer could hurt Nvidia and other chip makers, while a mild one would remove a worry.",
+   "posts": [
+    {
+     "handle": "DanielTNiles",
+     "url": "https://x.com/DanielTNiles/status/2136946108286771366",
+     "posted": "2026-12-26T22:03:49Z",
+     "says": "Background from last week: links a 4.4% weekly fall in chip stocks to Congress passing the rules."
+    }
+   ],
+   "verification": "reported",
+   "confirmed_by": [
+    {
+     "name": "Storm Media: no specific Chinese measure so far",
+     "url": "https://world.storm.mg/articles/1196227"
+    },
+    {
+     "name": "TrendForce: Trump will let the bill become law on January 1",
+     "url": "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1"
+    },
+    {
+     "name": "The Inference: small, phased steps expected",
+     "url": "https://theinference.org/article/china-plans-warning-shots-first-as-us-chip-curbs-become-law-on-january-2"
+    }
+   ],
+   "reaction": "Nvidia closed at $134.78, down 1.4%, and the chip fund SMH at $431.26, down 1.35%. The whole market fell, so we cannot tie this to China.",
+   "history": {
+    "summary": "We did not calculate past cases: China has promised a response but announced no specific measure, so there is no event to compare.",
+    "cases": [],
+    "limits": "Without enough fair cases, past moves tell us little."
+   },
+   "challenge": {
+    "news": "Most headlines say the bill becomes law on January 1; one says January 2. None we saw confirms that it has happened. China's response is reported as a warning and advisers' views, with no specific measure found.",
+    "strongest_counter": "The law and a mild first response have been expected for days, so much of it may already be in prices.",
+    "verdict": "stands"
+   }
+  },
+  {
+   "id": "n5",
+   "title": "Tesla rises on a down day, with its delivery report expected around January 2",
+   "category": "company",
+   "impact": "medium",
+   "tickers": [
+    "TSLA"
+   ],
+   "what": "Tesla says its robotaxis have passed 20 million miles without a human supervisor. The bigger number is still to come: fourth-quarter deliveries, expected around January 2. Analysts expect about 482,000 cars.",
+   "why_it_matters": "The report is likely to arrive while markets are shut, so Monday would be the first chance to react.",
+   "posts": [
+    {
+     "handle": "wallstengine",
+     "url": "https://x.com/wallstengine/status/2138761923340771831",
+     "posted": "2026-12-31T22:19:13Z",
+     "says": "Repeats Tesla's figures on robotaxi miles and cities."
+    }
+   ],
+   "verification": "reported",
+   "confirmed_by": [
+    {
+     "name": "Yahoo Finance: robotaxi fleet passes 20 million miles",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-robotaxi-fleet-passes-20-202608239.html"
+    },
+    {
+     "name": "GuruFocus: delivery forecasts",
+     "url": "https://www.gurufocus.com/news/9276724/tsla-tesla-q4-deliveries-seen-at-481925-vehicles"
+    },
+    {
+     "name": "Not a Tesla App: what to expect on January 2",
+     "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2"
+    }
+   ],
+   "reaction": "Tesla closed at $389.78, up 0.6%, after trading between $383.60 and $393.19. The post came after the close, and we cannot say what lifted the stock.",
+   "history": {
+    "summary": "Our December 28 prediction covers this event: Tesla fell on the first day after 4 of the last 5 fourth-quarter delivery reports. We did not recalculate it today.",
+    "cases": [],
+    "limits": "Without enough fair cases, past moves tell us little."
+   },
+   "challenge": {
+    "news": "The mileage is Tesla's own claim. The linked forecast page shows 481,925 cars, not 481,871.",
+    "strongest_counter": "Robotaxi miles say little about sales or profit, and a 0.6% rise is ordinary daily movement for Tesla.",
+    "verdict": "stands"
+   }
+  }
+ ],
+ "predictions": [
+  {
+   "id": "2026-12-31-close-p1",
+   "item_id": "n3",
+   "symbol": "GM",
+   "category": "policy",
+   "claim": "GM closes below $88 on January 8",
+   "rule": {
+    "type": "close_below",
+    "level": 88.0
+   },
+   "due": "2027-01-08",
+   "days": 5,
+   "ref_price": 90.32,
+   "base_rate": 0.24,
+   "p_initial": 0.28,
+   "p_raw": 0.25,
+   "skeptic": "The tariff is smaller than the 50% threatened, and US content in qualifying cars is not taxed. After the August threat, GM was down 1.8% after five more sessions, less than the 2.6% fall needed here. Cut from 28% to 25%: the forecaster's past cases were picked by hand and should not move the odds.",
+   "why": "This needs a fall of 2.6%. The usual rate is 24%. The higher tariff hurts GM, but it is smaller than the 50% threat, spares US content in qualifying cars and has no start date, so we stay close to the usual rate.",
+   "wrong_if": "Investors are relieved that the tariff is below 50%, or the start is delayed or softened.",
+   "p": 0.25,
+   "made_at": "2026-12-31T14:25:35-08:00",
+   "report_id": "2026-12-31-close",
+   "k_used": 1.0,
+   "status": "open"
+  },
+  {
+   "id": "2026-12-31-close-p2",
+   "item_id": "n1",
+   "symbol": "SPY",
+   "category": "macro",
+   "claim": "The S&P 500 fund SPY closes above $725 on January 8",
+   "rule": {
+    "type": "close_above",
+    "level": 725.0
+   },
+   "due": "2027-01-08",
+   "days": 5,
+   "ref_price": 723.09,
+   "base_rate": 0.538,
+   "p_initial": 0.52,
+   "p_raw": 0.52,
+   "skeptic": "Rising oil and bond yields, a possible Iran decision and the jobs report could all keep SPY below $725. On the other side, it needs only a 0.3% rise. No change. Both usual rates were rerun and match: 53.8% since 2016 and 52.8% since 2025.",
+   "why": "This needs a rise of 0.3%. The usual rate is 54%, or 53% using only prices since 2025. We go slightly lower because an Iran decision could come over the long weekend and the jobs report lands on the due date.",
+   "wrong_if": "Iran tension eases and oil falls back, or a softer jobs report calms worries about rate rises.",
+   "p": 0.52,
+   "made_at": "2026-12-31T14:25:35-08:00",
+   "report_id": "2026-12-31-close",
+   "k_used": 1.0,
+   "status": "open"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "event": "US markets closed. The copper tariff starts, and the AI chip bill is due to become law (January 2 according to Bloomberg)",
+   "why": "Watch for China's answer"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "event": "Tesla fourth-quarter deliveries (expected)",
+   "why": "Analysts expect about 482,000 cars"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "event": "First trading day of 2027",
+   "why": "First reaction to Canadian car tariffs and any weekend news. Two of our predictions come due"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "",
+   "event": "US jobs report for December",
+   "why": "The biggest number before the January Fed decision"
+  }
+ ],
+ "coverage": {
+  "accounts_checked": [
+   "@michaeljburry",
+   "@BillAckman",
+   "@DanielTNiles",
+   "@FirstSquawk",
+   "@Reuters",
+   "@DeItaone",
+   "@wallstengine",
+   "@SawyerMerritt",
+   "@TheBlockCo"
+  ],
+  "accounts_failed": [],
+  "notes": "Nine X accounts were opened, signed out, showing about five posts each. @NickTimiraos, one well-known investor in turn and one topic account were not opened, to save usage. Burry and Ackman had no new posts about a stock, and Niles had none since December 26. News was checked from search headlines, not full articles. Closing prices for QQQ, SMH and TLT come from a feed showing unusually low volume, so they may differ by a few cents from the official close. Our prediction that TLT would close above $80 today was wrong: it closed at $77.81. We had given it 40%, against a usual rate of 38%. We could not confirm a closing 10-year yield. A separate skeptic checked the draft. One search for new filings by well-known investors found nothing new. The scout, historian and forecaster work was done by one agent."
+ }
+}
