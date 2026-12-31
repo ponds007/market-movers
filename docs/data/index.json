@@ -1,6 +1,15 @@
 {
  "reports": [
   {
+   "id": "2026-12-31-midday",
+   "date": "2026-12-31",
+   "session": "midday",
+   "published_at": "2026-12-31T09:22:35-08:00",
+   "headline": "Oil jumps about 5% on reports that Trump is weighing new strikes on Iran, and stocks fall",
+   "items": 4,
+   "high": 1
+  },
+  {
    "id": "2026-12-30-close",
    "date": "2026-12-30",
    "session": "close",
